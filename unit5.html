@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unit 5 · Strategy Evaluation and Control · BPSM</title>
-<link rel="stylesheet" href="assets/style.css?v=3">
-<script src="assets/study.js?v=3"></script>
+<link rel="stylesheet" href="assets/style.css?v=4">
+<script src="assets/study.js?v=4"></script>
 </head>
 <body data-unit="5">
 <div class="shell">
@@ -97,12 +97,16 @@
 
   <figure class="dia">
     <figcaption>Where evaluation sits in the strategic management process</figcaption>
-<pre>
-  FORMULATE  ──►  IMPLEMENT  ──►  EVALUATE AND CONTROL
-  (Unit 3)        (Unit 4)        (Unit 5)
-      ▲                                  │
-      └────────── feedback ──────────────┘
-</pre>
+<div class="dg">
+  <div class="dg-flow">
+    <div class="dg-box"><b>Formulate</b><span>(Unit 3)</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Implement</b><span>(Unit 4)</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box accent"><b>Evaluate and control</b><span>(Unit 5)</span></div>
+  </div>
+  <div class="dg-loop">↺ feedback into Formulate</div>
+</div>
   </figure>
 
   <!-- ============ 5.1 ============ -->
@@ -128,18 +132,16 @@
   </div>
   <figure class="dia">
     <figcaption>How the three tables connect (Wheelen ch 4–6)</figcaption>
-<pre>
-  EFAS TABLE                 IFAS TABLE
-  8–10 key O and T           8–10 key S and W
-        │                          │
-        └──────────┬───────────────┘
-                   ▼
-            SFAS MATRIX
-     the 8–10 most important factors
-                   │
-                   ▼
-   strategic alternatives and recommendation
-</pre>
+<div class="dg"><div class="dg-flow v">
+  <div class="dg-cols c2" style="width:min(100%,520px)">
+    <div class="dg-box"><b>EFAS table</b><span>8–10 key O and T</span></div>
+    <div class="dg-box"><b>IFAS table</b><span>8–10 key S and W</span></div>
+  </div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-box soft"><b>SFAS matrix</b><span>the 8–10 most important factors</span></div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-box accent"><b>Strategic alternatives and recommendation</b></div>
+</div></div>
   </figure>
   <p><strong>How each table is built (Wheelen):</strong></p>
   <ol>
@@ -182,18 +184,23 @@
   <h3 id="s5-1c">Strategic audit process</h3>
   <figure class="dia">
     <figcaption>Wheelen's strategic audit: eight headings, in order (Appendix 1.A)</figcaption>
-<pre>
-  I.   CURRENT SITUATION         performance; mission, objectives, strategies, policies
-  II.  CORPORATE GOVERNANCE      board of directors, top management
-  III. EXTERNAL ENVIRONMENT      opportunities and threats            ──► EFAS
-  IV.  INTERNAL ENVIRONMENT      strengths and weaknesses by function ──► IFAS
-  V.   ANALYSIS OF STRATEGIC     the key factors in one matrix        ──► SFAS
-       FACTORS (SWOT)
-  VI.  STRATEGIC ALTERNATIVES    options, then the recommended strategy
-       AND RECOMMENDATION
-  VII. IMPLEMENTATION            programmes, budgets, procedures
-  VIII.EVALUATION AND CONTROL    feedback systems, standards, rewards
-</pre>
+<div class="dg"><div class="dg-flow v">
+  <div class="dg-box left"><b>I. Current situation</b><span>performance; mission, objectives, strategies, policies</span></div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-box left"><b>II. Corporate governance</b><span>board of directors, top management</span></div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-flow keep" style="width:min(100%,520px)"><div class="dg-box left"><b>III. External environment</b><span>opportunities and threats</span></div><div class="dg-arrow">→</div><div class="dg-box soft" style="flex:0 0 5.5rem"><b>EFAS</b></div></div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-flow keep" style="width:min(100%,520px)"><div class="dg-box left"><b>IV. Internal environment</b><span>strengths and weaknesses by function</span></div><div class="dg-arrow">→</div><div class="dg-box soft" style="flex:0 0 5.5rem"><b>IFAS</b></div></div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-flow keep" style="width:min(100%,520px)"><div class="dg-box left"><b>V. Analysis of strategic factors (SWOT)</b><span>the key factors in one matrix</span></div><div class="dg-arrow">→</div><div class="dg-box soft" style="flex:0 0 5.5rem"><b>SFAS</b></div></div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-box left"><b>VI. Strategic alternatives and recommendation</b><span>options, then the recommended strategy</span></div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-box left"><b>VII. Implementation</b><span>programmes, budgets, procedures</span></div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-box left accent"><b>VIII. Evaluation and control</b><span>feedback systems, standards, rewards</span></div>
+</div></div>
   </figure>
   <p>The headings follow the strategic decision-making process: evaluate current performance, scan, formulate, implement, then evaluate and control. Not every question fits every firm; the auditor adapts the list.</p>
   <div class="box eg">
@@ -226,18 +233,18 @@
   <p><strong>Risks of misaligning internal gaps and external factors (slide 8):</strong></p>
   <figure class="dia">
     <figcaption>Two ways inside and outside fall out of line</figcaption>
-<pre>
-                       INTERNAL SIDE
-                 resources missing      strength over-used
-               ┌─────────────────────┬─────────────────────┐
-  EXTERNAL     │  STRATEGIC DRIFT    │  CORE RIGIDITY      │
-  SIDE         │  chases a new       │  ignores external   │
-               │  opportunity        │  disruption         │
-               ├─────────────────────┼─────────────────────┤
-  RESULT       │  failed execution   │  competitive        │
-               │                     │  obsolescence       │
-               └─────────────────────┴─────────────────────┘
-</pre>
+<div class="dg">
+  <div class="dg-label">Internal side</div>
+  <div class="dg-matrix" style="--cols:2">
+    <div></div><div class="dg-ax">Resources missing</div><div class="dg-ax">Strength over-used</div>
+    <div class="dg-ax y">External side</div>
+    <div class="dg-cell"><b>Strategic drift</b><span>chases a new opportunity</span></div>
+    <div class="dg-cell"><b>Core rigidity</b><span>ignores external disruption</span></div>
+    <div class="dg-ax y">Result</div>
+    <div class="dg-cell hi"><b>Failed execution</b></div>
+    <div class="dg-cell hi"><b>Competitive obsolescence</b></div>
+  </div>
+</div>
   </figure>
 
   <h3 id="s5-2a">Strategic drift</h3>
@@ -302,22 +309,31 @@
   <p>Firms need society to see their actions as acceptable. That acceptance is the <strong>licence to operate</strong>: support, resources and trust from society. A government licence and a social licence are not the same thing.</p>
   <figure class="dia">
     <figcaption>Legitimacy: three forms, three tasks, two ways to manage it</figcaption>
-<pre>
-   PRAGMATIC              MORAL                  COGNITIVE
-   "Does it benefit me?"  "Is it the right       "Does it make sense?"
-                           thing?"
-        \                    |                     /
-         └────────────────────┼────────────────────┘
-                              ▼
-                 LEGITIMACY = LICENCE TO OPERATE
-                 support, resources and trust from society
-                              │
-                 tasks:  GAIN ──► MAINTAIN ──► REPAIR
-                              │
-          ┌───────────────────┴───────────────────┐
-   SUBSTANTIVE actions                     SYMBOLIC actions
-   change what the firm actually does      change only how the firm appears
-</pre>
+<div class="dg"><div class="dg-flow v">
+  <div class="dg-cols c3" style="width:100%">
+    <div class="dg-box"><b>Pragmatic</b><span>"Does it benefit me?"</span></div>
+    <div class="dg-box"><b>Moral</b><span>"Is it the right thing?"</span></div>
+    <div class="dg-box"><b>Cognitive</b><span>"Does it make sense?"</span></div>
+  </div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-box accent"><b>Legitimacy = licence to operate</b><span>support, resources and trust from society</span></div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-stack" style="width:min(100%,520px)">
+    <div class="dg-label">Tasks</div>
+    <div class="dg-flow keep">
+      <div class="dg-box soft"><b>Gain</b></div>
+      <div class="dg-arrow">→</div>
+      <div class="dg-box soft"><b>Maintain</b></div>
+      <div class="dg-arrow">→</div>
+      <div class="dg-box soft"><b>Repair</b></div>
+    </div>
+  </div>
+  <div class="dg-arrow">↓</div>
+  <div class="dg-cols c2" style="width:min(100%,520px)">
+    <div class="dg-box good"><b>Substantive actions</b><span>change what the firm actually does</span></div>
+    <div class="dg-box muted"><b>Symbolic actions</b><span>change only how the firm appears</span></div>
+  </div>
+</div></div>
   </figure>
   <p><strong>Repair needs substantive action, not symbolic action.</strong></p>
   <div class="box eg">
@@ -342,13 +358,21 @@
   <p>Sustainability drives innovation in five stages (the model is from Nidumolu, Prahalad and Rangaswami, <em>HBR</em> 2009):</p>
   <figure class="dia">
     <figcaption>Five stages of change</figcaption>
-<pre>
-  1 COMPLIANCE ──► 2 SUSTAINABLE ──► 3 SUSTAINABLE ──► 4 NEW BUSINESS ──► 5 NEXT-PRACTICE
-                     VALUE CHAINS      PRODUCTS          MODELS             PLATFORMS
-  experiment early   cut waste,        redesign          new ways to        platforms that
-  with materials     greener inputs,   products and      deliver and        manage energy
-  and processes      clean energy      packaging         capture value      and resources
-</pre>
+<div class="dg">
+  <div class="dg-flow">
+    <div class="dg-box"><b>1 Compliance</b><span>experiment early with materials and processes</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>2 Sustainable value chains</b><span>cut waste, greener inputs, clean energy</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>3 Sustainable products</b><span>redesign products and packaging</span></div>
+  </div>
+  <div class="dg-flow" style="margin-top:.7rem">
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>4 New business models</b><span>new ways to deliver and capture value</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box accent"><b>5 Next-practice platforms</b><span>platforms that manage energy and resources</span></div>
+  </div>
+</div>
   </figure>
   <p>It is <strong>a map of possibilities, not a guaranteed sequence</strong>, and each stage also changes the firm's risk.</p>
   <div class="box eg">
@@ -360,22 +384,18 @@
   <p>Two axes, <strong>today vs tomorrow</strong> and <strong>internal vs external</strong>, give four strategies, each with a driver and a payoff. Together they build shareholder value; a balanced firm works on all four.</p>
   <figure class="dia">
     <figcaption>Sustainable value framework</figcaption>
-<pre>
-                        INTERNAL                         EXTERNAL
-                ┌────────────────────────────────┬────────────────────────────────┐
-   TOMORROW     │ CLEAN TECHNOLOGY               │ SUSTAINABILITY VISION          │
-                │ driver: disruptive technologies│ driver: poverty and inequity   │
-                │ payoff: innovation and         │ payoff: growth path and        │
-                │ repositioning                  │ trajectory                     │
-                ├────────────────────────────────┼────────────────────────────────┤
-   TODAY        │ POLLUTION PREVENTION           │ PRODUCT STEWARDSHIP            │
-                │ driver: material use, waste,   │ driver: civil society          │
-                │ pollution                      │ stakeholders                   │
-                │ payoff: cost and risk reduction│ payoff: reputation and         │
-                │                                │ legitimacy                     │
-                └────────────────────────────────┴────────────────────────────────┘
-                                 = SHAREHOLDER VALUE
-</pre>
+<div class="dg">
+  <div class="dg-matrix" style="--cols:2">
+    <div></div><div class="dg-ax">Internal</div><div class="dg-ax">External</div>
+    <div class="dg-ax y">Tomorrow</div>
+    <div class="dg-cell"><b>Clean technology</b><span>driver: disruptive technologies</span><span>payoff: innovation and repositioning</span></div>
+    <div class="dg-cell"><b>Sustainability vision</b><span>driver: poverty and inequity</span><span>payoff: growth path and trajectory</span></div>
+    <div class="dg-ax y">Today</div>
+    <div class="dg-cell"><b>Pollution prevention</b><span>driver: material use, waste, pollution</span><span>payoff: cost and risk reduction</span></div>
+    <div class="dg-cell"><b>Product stewardship</b><span>driver: civil society stakeholders</span><span>payoff: reputation and legitimacy</span></div>
+  </div>
+  <div class="dg-box accent" style="margin:.7rem auto 0;max-width:320px"><b>= Shareholder value</b></div>
+</div>
   </figure>
   <div class="box eg">
     <span class="box-label">Example · one firm per box</span>
@@ -386,11 +406,15 @@
   <p>Credible sustainability helps a brand compete on more than price. The chain:</p>
   <figure class="dia">
     <figcaption>From practice to differentiation</figcaption>
-<pre>
-  SUSTAINABLE PRACTICE ──► VERIFIABLE CLAIMS ──► BRAND AND INVESTOR TRUST ──► DIFFERENTIATION
-  real changes to          specific, measurable,  built slowly through        less reliance on
-  products and operations  independently checked  consistent delivery        price cuts
-</pre>
+<div class="dg"><div class="dg-flow">
+  <div class="dg-box"><b>Sustainable practice</b><span>real changes to products and operations</span></div>
+  <div class="dg-arrow">→</div>
+  <div class="dg-box"><b>Verifiable claims</b><span>specific, measurable, independently checked</span></div>
+  <div class="dg-arrow">→</div>
+  <div class="dg-box"><b>Brand and investor trust</b><span>built slowly through consistent delivery</span></div>
+  <div class="dg-arrow">→</div>
+  <div class="dg-box accent"><b>Differentiation</b><span>less reliance on price cuts</span></div>
+</div></div>
   </figure>
   <p><strong>Payoffs:</strong> customers cost less to win; a modest price premium is possible; the cost of capital falls. <strong>Risk:</strong> a gap between what a firm says and what it does (<strong>greenwashing</strong>) loses trust quickly.</p>
   <div class="box eg">
@@ -436,16 +460,19 @@
   <h3 id="s5-4b">How to integrate ESG</h3>
   <figure class="dia">
     <figcaption>Integration steps, condensed from the group's nine-step roadmap</figcaption>
-<pre>
-  1. DIAGNOSE          ──►  2. COMMIT FROM   ──►  3. MAKE ESG DATA VISIBLE
-     materiality             THE TOP               dashboards inside the
-     assessment              board and CEO         Balanced Scorecard (5.8)
-                                                          │
-                                                          ▼
-  5. REVIEW ASSUMPTIONS ◄── 4. ALIGN INCENTIVES AND ASSURE
-     yearly: are the           pay linked to ESG goals; independent
-     targets still right?      assurance (SEBI's BRSR Core)
-</pre>
+<div class="dg">
+  <div class="dg-flow">
+    <div class="dg-box"><b>1. Diagnose</b><span>materiality assessment</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>2. Commit from the top</b><span>board and CEO</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>3. Make ESG data visible</b><span>dashboards inside the Balanced Scorecard (5.8)</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>4. Align incentives and assure</b><span>pay linked to ESG goals; independent assurance (SEBI's BRSR Core)</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box accent"><b>5. Review assumptions</b><span>yearly: are the targets still right?</span></div>
+  </div>
+</div>
   </figure>
   <p>In India, SEBI's <strong>BRSR</strong> (Business Responsibility and Sustainability Reporting) is mandatory for the top 1,000 listed companies, and BRSR Core adds key indicators that must be independently assured.</p>
 
@@ -492,16 +519,19 @@
   <p>Wheelen lists six climate risks: regulatory, supply chain, product and technology, litigation, reputational and physical. The first five are transition risks in today's TCFD language.</p>
   <figure class="dia">
     <figcaption>Climate risk assessment: five steps</figcaption>
-<pre>
-  1. IDENTIFY EXPOSURE   ──►  2. RUN CLIMATE     ──►  3. QUANTIFY
-     sites, suppliers,          SCENARIOS              FINANCIAL IMPACT
-     products, markets          low-carbon vs          lost output, costs,
-                                high-warming           revenue at risk
-                                                              │
-                                                              ▼
-  5. MONITOR THROUGH KPIs  ◄──  4. RESPOND: mitigation (cut emissions)
-     emissions, days lost          and adaptation (protect assets)
-</pre>
+<div class="dg">
+  <div class="dg-flow">
+    <div class="dg-box"><b>1. Identify exposure</b><span>sites, suppliers, products, markets</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>2. Run climate scenarios</b><span>low-carbon vs high-warming</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>3. Quantify financial impact</b><span>lost output, costs, revenue at risk</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>4. Respond</b><span>mitigation (cut emissions) and adaptation (protect assets)</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box accent"><b>5. Monitor through KPIs</b><span>emissions, days lost</span></div>
+  </div>
+</div>
   </figure>
   <p>Step 2 is scenario planning applied to climate (see <a href="unit3b.html">Unit 3B</a>). The same steps also show <strong>opportunities</strong>: efficiency, renewables and green products.</p>
   <div class="box eg">
@@ -535,30 +565,59 @@
   <h3 id="s5-6a">Linear vs circular vs regenerative</h3>
   <figure class="dia">
     <figcaption>Only the linear model ends in waste (student deck, slide 3)</figcaption>
-<pre>
-  LINEAR:        EXTRACT ──► MAKE ──► USE ──► DISPOSE (waste)
-
-  CIRCULAR:      DESIGN TO LAST ──► MAKE ──► USE AND SHARE ──► TAKE BACK
-                       ▲                                           │
-                       └──── repair, reuse, remanufacture, recycle ┘
-
-  REGENERATIVE:  RESTORE SOURCE ──► MAKE ──► USE ──► RETURN
-                       ▲                               │
-                       └── materials rebuild soil, ◄───┘
-                           water and communities
-</pre>
+<div class="dg">
+  <div class="dg-label">Linear</div>
+  <div class="dg-flow">
+    <div class="dg-box"><b>Extract</b></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Make</b></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Use</b></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box bad"><b>Dispose</b><span>(waste)</span></div>
+  </div>
+  <div class="dg-label" style="margin-top:1.2rem">Circular</div>
+  <div class="dg-flow">
+    <div class="dg-box"><b>Design to last</b></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Make</b></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Use and share</b></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box soft"><b>Take back</b></div>
+  </div>
+  <div class="dg-loop">↺ repair, reuse, remanufacture, recycle: back to Design to last</div>
+  <div class="dg-label" style="margin-top:1.2rem">Regenerative</div>
+  <div class="dg-flow">
+    <div class="dg-box"><b>Restore source</b></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Make</b></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Use</b></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box good"><b>Return</b></div>
+  </div>
+  <div class="dg-loop">↺ materials rebuild soil, water and communities: back to Restore source</div>
+</div>
   </figure>
 
   <h3 id="s5-6b">Five circular business model archetypes</h3>
   <figure class="dia">
     <figcaption>Each archetype acts at a different stage of the value chain (student deck, slide 4)</figcaption>
-<pre>
-  SOURCE INPUTS ──► SELL / DELIVER ──► USE ──────► MAINTAIN ──────► END OF LIFE
-  Circular          Product as a       Sharing     Product life     Resource
-  supply chain      service            platforms   extension        recovery
-       ▲                                                                │
-       └──────────── recovered materials flow back as inputs ◄──────────┘
-</pre>
+<div class="dg">
+  <div class="dg-flow">
+    <div class="dg-box"><b>Source inputs</b><span>Circular supply chain</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Sell / deliver</b><span>Product as a service</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Use</b><span>Sharing platforms</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Maintain</b><span>Product life extension</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>End of life</b><span>Resource recovery</span></div>
+  </div>
+  <div class="dg-loop">↺ recovered materials flow back as inputs</div>
+</div>
   </figure>
   <div class="tbl-scroll">
     <table>
@@ -577,21 +636,22 @@
   <p>Regenerative models go beyond "less bad" towards <strong>net positive impact</strong>.</p>
   <figure class="dia">
     <figcaption>The sustainability ladder (student deck, slide 5)</figcaption>
-<pre>
-                                    ┌───────────────────┐   ▲ net positive
-                                    │ 4  REGENERATIVE   │   │
-                                    │ do good: restore  │   │
-                        ┌───────────┴───────┬───────────┘   │
-                        │ 3  CIRCULAR       │               │
-                        │ do no net harm    │               │
-            ┌───────────┴───────┬───────────┘               │
-            │ 2  EFFICIENCY     │                           │
-            │ do less harm      │                           │
-┌───────────┴───────┬───────────┘                           │
-│ 1  COMPLIANCE     │  (the reactive approach in 5.3)       │ "less bad"
-│ meet legal minimum│
-└───────────────────┘
-</pre>
+<div class="dg">
+<svg class="dg-svg" viewBox="0 0 640 290" role="img" aria-label="Sustainability ladder: four steps rising from compliance to regenerative">
+  <rect class="fill" x="20" y="195" width="138" height="55"/>
+  <rect class="fill" x="158" y="140" width="138" height="110"/>
+  <rect class="fill" x="296" y="85" width="138" height="165"/>
+  <rect class="fill" x="434" y="30" width="138" height="220"/>
+  <text class="t" x="29" y="217">1  Compliance</text><text x="29" y="237">meet legal minimum</text>
+  <text class="t" x="167" y="162">2  Efficiency</text><text x="167" y="182">do less harm</text>
+  <text class="t" x="305" y="107">3  Circular</text><text x="305" y="127">do no net harm</text>
+  <text class="a" x="443" y="52">4  Regenerative</text><text x="443" y="72">do good: restore</text>
+  <text x="20" y="274">(the reactive approach in 5.3)</text>
+  <line class="ax" x1="596" y1="250" x2="596" y2="38"/>
+  <line class="ax" x1="596" y1="38" x2="589" y2="50"/><line class="ax" x1="596" y1="38" x2="603" y2="50"/>
+  <text class="a" x="596" y="24" text-anchor="middle">net positive</text>
+  <text x="596" y="274" text-anchor="middle">"less bad"</text>
+</svg></div>
   </figure>
   <p><strong>Forms of regenerative practice:</strong> regenerative agriculture (soil, carbon, water); nature-positive sourcing (forests, wetlands); regenerative design (buildings that make energy and clean water); social regeneration (fair prices, community ownership); climate-positive operations.</p>
   <p><strong>The key line: circularity is about materials; regeneration is about living systems.</strong></p>
@@ -690,14 +750,18 @@
   <p><strong>Strategic integration (Balanced Scorecard approach), slide 11:</strong> linking leading indicators across the Customer, Internal Process and Learning and Growth perspectives directly to lagging Financial outcomes <strong>prevents short-termism</strong>.</p>
   <figure class="dia">
     <figcaption>Leading drivers feed the lagging result</figcaption>
-<pre>
-  LEADING (drivers) ─────────────────────────────────────────►  LAGGING (outcome)
-
-  LEARNING AND GROWTH ──► INTERNAL PROCESS ──► CUSTOMER ──────► FINANCIAL
-  attrition in key        R&amp;D pipeline        NPS, CAC          revenue growth,
-  roles, digital          velocity                              EBITDA, ROIC, EPS
-  adoption
-</pre>
+<div class="dg">
+  <div class="dg-flow">
+    <div class="dg-box"><b>Learning and growth</b><span>attrition in key roles, digital adoption</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Internal process</b><span>R&amp;D pipeline velocity</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box"><b>Customer</b><span>NPS, CAC</span></div>
+    <div class="dg-arrow">→</div>
+    <div class="dg-box accent"><b>Financial</b><span>revenue growth, EBITDA, ROIC, EPS</span></div>
+  </div>
+  <div class="dg-axis-title" style="margin-top:.8rem;border-top:2px solid var(--rule-strong);padding-top:.4rem">Leading (drivers) &nbsp;→ → →&nbsp; Lagging (outcome)</div>
+</div>
   </figure>
   <div class="box eg">
     <span class="box-label">Example · an airline such as IndiGo</span>
@@ -728,15 +792,13 @@
   </ul>
   <figure class="dia">
     <figcaption>How it evolved (Kaplan and Norton, HBR)</figcaption>
-<pre>
-  1992 ─────────────────────► 1996 ─────────────────────► 2000
-  PERFORMANCE                  STRATEGIC MANAGEMENT        STRATEGY MAPS
-  MEASUREMENT                  SYSTEM                      one-page cause-and-effect
-  three non-financial          used to run the firm:       diagram: learning drives
-  perspectives added;          clarify, communicate,       processes, processes win
-  the pilot's cockpit          link to budgets, learn      customers, customers drive
-                                                           financial results
-</pre>
+<div class="dg"><div class="dg-flow">
+  <div class="dg-box"><b>1992 · Performance measurement</b><span>three non-financial perspectives added; the pilot's cockpit</span></div>
+  <div class="dg-arrow">→</div>
+  <div class="dg-box"><b>1996 · Strategic management system</b><span>used to run the firm: clarify, communicate, link to budgets, learn</span></div>
+  <div class="dg-arrow">→</div>
+  <div class="dg-box accent"><b>2000 · Strategy maps</b><span>one-page cause-and-effect diagram: learning drives processes, processes win customers, customers drive financial results</span></div>
+</div></div>
   </figure>
 
   <h3 id="s5-8b">The four perspectives</h3>
@@ -753,12 +815,15 @@
   </div>
   <figure class="dia">
     <figcaption>Read from the bottom up (the strategy map logic)</figcaption>
-<pre>
-        FINANCIAL           ▲  customers drive financial results
-        CUSTOMER            ▲  processes win customers
-        INTERNAL PROCESS    ▲  people and systems drive processes
-        LEARNING AND GROWTH
-</pre>
+<div class="dg"><div class="dg-flow v">
+  <div class="dg-box accent"><b>Financial</b></div>
+  <div class="dg-arrow">↑<small>customers drive financial results</small></div>
+  <div class="dg-box"><b>Customer</b></div>
+  <div class="dg-arrow">↑<small>processes win customers</small></div>
+  <div class="dg-box"><b>Internal process</b></div>
+  <div class="dg-arrow">↑<small>people and systems drive processes</small></div>
+  <div class="dg-box soft"><b>Learning and growth</b></div>
+</div></div>
   </figure>
 
   <div class="box eg">
@@ -799,15 +864,15 @@
   </ul>
   <figure class="dia">
     <figcaption>From objective to target: the class's real-world example, Tata Motors</figcaption>
-<pre>
-  OBJECTIVE            ──►  KPI                  ──►  TARGET                ──►  RESULT
-  what we want              how we measure           the level we aim for
-  to achieve                progress                 and by when
-  Strengthen the            Net automotive           Zero net debt              Achieved: in May 2025
-  balance sheet             debt                     by FY25                    Tata Motors said its
-                                                                                automotive business was
-                                                                                net debt-free, "as committed"
-</pre>
+<div class="dg"><div class="dg-flow">
+  <div class="dg-box"><b>Objective</b><span>what we want to achieve</span><span><strong>Strengthen the balance sheet</strong></span></div>
+  <div class="dg-arrow">→</div>
+  <div class="dg-box"><b>KPI</b><span>how we measure progress</span><span><strong>Net automotive debt</strong></span></div>
+  <div class="dg-arrow">→</div>
+  <div class="dg-box"><b>Target</b><span>the level we aim for and by when</span><span><strong>Zero net debt by FY25</strong></span></div>
+  <div class="dg-arrow">→</div>
+  <div class="dg-box good"><b>Result</b><span><strong>Achieved:</strong> in May 2025 Tata Motors said its automotive business was net debt-free, "as committed"</span></div>
+</div></div>
   </figure>
   <ul>
     <li><strong>Lagging KPIs</strong> show the result after it has happened: profit, market share, net debt.</li>
@@ -839,13 +904,13 @@
   </div>
   <figure class="dia">
     <figcaption>The shift in where advantage comes from</figcaption>
-<pre>
-  TRADITIONAL ADVANTAGE              DIGITAL ERA ADVANTAGE
-  physical scale, plants     ──►     asset-light, cloud
-  owning the whole chain     ──►     owning one high-margin slice
-  physical assets            ──►     ecosystem and user data
-  cost rises with volume     ──►     near-zero cost per extra user
-</pre>
+<div class="dg"><div class="dg-stack" style="max-width:600px;margin:0 auto">
+  <div class="dg-flow keep"><div class="dg-label" style="flex:1 1 0">Traditional advantage</div><div class="dg-arrow" style="visibility:hidden">→</div><div class="dg-label" style="flex:1 1 0">Digital era advantage</div></div>
+  <div class="dg-flow keep"><div class="dg-box muted"><b>physical scale, plants</b></div><div class="dg-arrow">→</div><div class="dg-box soft"><b>asset-light, cloud</b></div></div>
+  <div class="dg-flow keep"><div class="dg-box muted"><b>owning the whole chain</b></div><div class="dg-arrow">→</div><div class="dg-box soft"><b>owning one high-margin slice</b></div></div>
+  <div class="dg-flow keep"><div class="dg-box muted"><b>physical assets</b></div><div class="dg-arrow">→</div><div class="dg-box soft"><b>ecosystem and user data</b></div></div>
+  <div class="dg-flow keep"><div class="dg-box muted"><b>cost rises with volume</b></div><div class="dg-arrow">→</div><div class="dg-box soft"><b>near-zero cost per extra user</b></div></div>
+</div></div>
   </figure>
   <p>Link: this wears down entry barriers in Five Forces (<a href="unit2a.html#s2-3">2.3</a>) and explains why platform strategies matter (<a href="unit3b.html">Unit 3B</a>). For evaluation, it is a reason to keep testing the strategy's premises (<a href="#s5-11">5.11</a>).</p>
 
@@ -894,15 +959,24 @@
   </div>
   <figure class="dia">
     <figcaption>Where the four controls act over time</figcaption>
-<pre>
-  STRATEGY                                                     TIME ──►
-  FORMULATED ─────────────── STRATEGY BEING IMPLEMENTED ───────────────►
-      │
-      ├── PREMISE CONTROL ············ are our assumptions still true?
-      ├── IMPLEMENTATION CONTROL ····· milestones, thrusts, budgets
-      ├── STRATEGIC SURVEILLANCE ····· wide, unfocused scanning
-      └── SPECIAL ALERT CONTROL ······ ✱ sudden shock: reassess now
-</pre>
+<div class="dg">
+<svg class="dg-svg" viewBox="0 0 640 250" role="img" aria-label="Four strategic controls branching from the strategy as it is implemented over time">
+  <text class="t" x="20" y="28">Strategy formulated</text>
+  <text class="t" x="560" y="28">Time →</text>
+  <line class="ln" x1="50" y1="50" x2="615" y2="50"/>
+  <line class="ln" x1="615" y1="50" x2="603" y2="43"/><line class="ln" x1="615" y1="50" x2="603" y2="57"/>
+  <text class="a" x="250" y="40">Strategy being implemented</text>
+  <circle class="fill" cx="50" cy="50" r="7"/>
+  <line class="ax" x1="50" y1="57" x2="50" y2="215"/>
+  <line class="ax" x1="50" y1="95" x2="72" y2="95"/><text class="t" x="80" y="100">Premise control</text>
+  <line class="grid" x1="200" y1="95" x2="300" y2="95"/><text x="310" y="100">are our assumptions still true?</text>
+  <line class="ax" x1="50" y1="135" x2="72" y2="135"/><text class="t" x="80" y="140">Implementation control</text>
+  <line class="grid" x1="245" y1="135" x2="300" y2="135"/><text x="310" y="140">milestones, thrusts, budgets</text>
+  <line class="ax" x1="50" y1="175" x2="72" y2="175"/><text class="t" x="80" y="180">Strategic surveillance</text>
+  <line class="grid" x1="240" y1="175" x2="300" y2="175"/><text x="310" y="180">wide, unfocused scanning</text>
+  <line class="ax" x1="50" y1="215" x2="72" y2="215"/><text class="t" x="80" y="220">Special alert control</text>
+  <line class="grid" x1="235" y1="215" x2="300" y2="215"/><text class="a" x="310" y="220">✱ sudden shock: reassess now</text>
+</svg></div>
   </figure>
   <p>Premise and implementation control are <strong>focused</strong>. Surveillance and special alert are <strong>wide nets</strong> for what the plan did not expect. Surveillance uses the same scanning as <a href="unit2a.html#s2-1">2.1</a>; here its purpose is correction.</p>
 
