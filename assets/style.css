@@ -385,6 +385,14 @@ figure.dia figcaption {
   background: var(--bg-soft);
   border-bottom: 1px solid var(--rule);
 }
+figure.dia img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  padding: 1rem;
+  background: #fff;
+}
 figure.dia pre {
   margin: 0;
   padding: 1.35rem 1.2rem;
