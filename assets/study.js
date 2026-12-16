@@ -100,6 +100,7 @@
         if (e < len) t.splitText(e);
         var mid = s > 0 ? t.splitText(s) : t;
         if (!mid.textContent.trim()) return;
+        if (mid.parentNode.closest && mid.parentNode.closest('svg')) return; // marks cannot render inside SVG charts
         var m = document.createElement('mark');
         m.className = 'hl hl-' + h.c;
         m.setAttribute('data-hid', h.id);
