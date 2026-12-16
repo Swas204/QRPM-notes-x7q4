@@ -70,7 +70,7 @@
       var el = node && (node.nodeType === 1 ? node : node.parentNode);
       return el && el.closest ? el.closest('.topic') : null;
     }
-    function skipped(t) { var p = t.parentNode; return !p || !!p.closest('button, .done-bar, .hl-pop, .hl-panel'); }
+    function skipped(t) { var p = t.parentNode; return !p || !!p.closest('button, .done-bar, .hl-pop, .hl-panel, .cue'); }
     function textNodes(root) {
       var out = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
       while ((n = w.nextNode())) if (!skipped(n)) out.push(n);
@@ -109,6 +109,7 @@
     }
     function marksOf(id) { return document.querySelectorAll('mark.hl[data-hid="' + id + '"]'); }
     function unwrap(id) {
+      removeCue(id);
       Array.prototype.forEach.call(marksOf(id), function (m) {
         var parent = m.parentNode;
         while (m.firstChild) parent.insertBefore(m.firstChild, m);
@@ -117,8 +118,48 @@
       });
     }
 
+    /* memory cues: a note attached to a highlight, shown as a small card under its block */
+    function cueOf(id) { return document.querySelector('.cue[data-hid="' + id + '"]'); }
+    function removeCue(id) { var c = cueOf(id); if (c) c.parentNode.removeChild(c); }
+    function grow(ta) { ta.style.height = 'auto'; ta.style.height = (ta.scrollHeight + 2) + 'px'; }
+    function renderCue(h, focus) {
+      removeCue(h.id);
+      var m = marksOf(h.id)[0];
+      if (!m || h.n === undefined) return;
+      Array.prototype.forEach.call(marksOf(h.id), function (el) { el.classList.add('has-cue'); });
+      var card = document.createElement('div');
+      card.className = 'cue';
+      card.setAttribute('data-hid', h.id);
+      card.innerHTML = '<div class="cue-head"><span class="cue-label">Memory cue</span><button type="button" class="cue-del" title="Delete this cue" aria-label="Delete this cue">\u00d7</button></div><textarea rows="1" placeholder="Type your memory cue..."></textarea>';
+      var ta = card.querySelector('textarea');
+      ta.value = h.n || '';
+      var timer;
+      ta.addEventListener('input', function () {
+        grow(ta);
+        h.n = ta.value;
+        clearTimeout(timer);
+        timer = setTimeout(save, 400);
+      });
+      card.querySelector('.cue-del').addEventListener('click', function () {
+        if (h.n && !confirm('Delete this memory cue?')) return;
+        delete h.n;
+        removeCue(h.id);
+        Array.prototype.forEach.call(marksOf(h.id), function (el) { el.classList.remove('has-cue'); });
+        save();
+      });
+      var block = m.closest('li, td, th, .dg-box, .dg-cell') ;
+      if (block) block.appendChild(card);
+      else {
+        block = m.closest('p, h3, h4, h5, figure, .box, blockquote, .q-text, .compare, .tbl-scroll') || m.parentNode;
+        block.parentNode.insertBefore(card, block.nextSibling);
+      }
+      grow(ta);
+      if (focus) setTimeout(function () { ta.focus(); grow(ta); }, 0);
+    }
+
     // restore in the order they were made
     list.forEach(apply);
+    list.forEach(function (h) { if (h.n !== undefined) renderCue(h, false); });
 
     /* popup */
     var pop = document.createElement('div');
@@ -167,6 +208,21 @@
         sel.removeAllRanges();
         hidePop();
       });
+      var cueBtn = document.createElement('button');
+      cueBtn.type = 'button';
+      cueBtn.className = 'hl-cue';
+      cueBtn.textContent = 'Cue';
+      cueBtn.title = 'Highlight and add a memory cue';
+      cueBtn.addEventListener('click', function () {
+        var h = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), t: root.dataset.id, s: s, e: e, c: lastColor, x: text.slice(0, 160), n: '' };
+        list.push(h);
+        apply(h);
+        save();
+        sel.removeAllRanges();
+        hidePop();
+        renderCue(h, true);
+      });
+      pop.appendChild(cueBtn);
       place(r.getBoundingClientRect());
       return true;
     }
@@ -182,6 +238,16 @@
         save();
         hidePop();
       });
+      var cb = document.createElement('button');
+      cb.type = 'button';
+      cb.className = 'hl-cue';
+      cb.textContent = h.n !== undefined ? 'Edit cue' : 'Add cue';
+      cb.addEventListener('click', function () {
+        if (h.n === undefined) { h.n = ''; save(); renderCue(h, true); }
+        else { var c = cueOf(id); if (c) { var ta = c.querySelector('textarea'); ta.focus(); } }
+        hidePop();
+      });
+      pop.appendChild(cb);
       var del = document.createElement('button');
       del.type = 'button';
       del.className = 'hl-del';
@@ -198,6 +264,7 @@
 
     function onUp(e) {
       if (pop.contains(e.target) || panel.contains(e.target)) return;
+      if (e.target.closest && e.target.closest('.cue')) { hidePop(); return; }
       setTimeout(function () {
         if (newFromSelection()) return;
         var m = e.target.closest && e.target.closest('mark.hl');
@@ -214,7 +281,7 @@
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'sb-icon sb-hl';
-    btn.title = 'Highlights on this page';
+    btn.title = 'Highlights and memory cues on this page';
     btn.setAttribute('aria-label', btn.title);
     btn.innerHTML = HL_ICON + '<span class="hl-count"></span>';
     var themeBtn = bar.querySelector('#sbTheme');
@@ -233,10 +300,10 @@
     }
     function renderPanel() {
       if (panel.hidden) return;
-      panel.innerHTML = '<div class="hl-head"><b>Highlights on this page</b><button type="button" class="hl-close" aria-label="Close">×</button></div>';
+      panel.innerHTML = '<div class="hl-head"><b>Highlights and cues on this page</b><button type="button" class="hl-close" aria-label="Close">×</button></div>';
       panel.querySelector('.hl-close').addEventListener('click', function () { panel.hidden = true; });
       if (!list.length) {
-        panel.insertAdjacentHTML('beforeend', '<p class="hl-empty">Nothing yet. Select any text on the page and pick a colour.</p>');
+        panel.insertAdjacentHTML('beforeend', '<p class="hl-empty">Nothing yet. Select any text on the page, then pick a colour to highlight it or Cue to add a memory cue.</p>');
         return;
       }
       // in page order, not creation order
@@ -251,6 +318,7 @@
         row.innerHTML = '<span class="dot hl-' + h.c + '"></span><span class="hl-txt"></span><span class="hl-where"></span>';
         row.querySelector('.hl-txt').textContent = h.x;
         row.querySelector('.hl-where').textContent = where;
+        if (h.n) { var nt = document.createElement('span'); nt.className = 'hl-note'; nt.textContent = 'Cue: ' + h.n; row.insertBefore(nt, row.querySelector('.hl-where')); }
         row.addEventListener('click', function () {
           var m = marksOf(h.id)[0];
           if (!m) return;
