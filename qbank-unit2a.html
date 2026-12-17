@@ -31,13 +31,18 @@
     <a class="side-unit" href="qbank-unit3.html"><span class="su-n">Q3</span><span>Unit 3 questions</span></a>
     <a class="side-unit" href="qbank-unit4.html"><span class="su-n">Q4</span><span>Unit 4 questions</span></a>
   </div>
+  <div class="side-group">
+    <h4>Important</h4>
+    <a class="side-unit" href="important.html"><span class="su-n">★</span><span>Classroom assignments</span></a>
+    <a class="side-unit" href="practice.html"><span class="su-n">PQ</span><span>Practice questions</span></a>
+  </div>
 
   <div class="side-group">
     <h4>Section A · 5 marks</h4>
     <ul class="side-toc">
       <li><a href="#q1">Q1 · Meera's index fund VaR</a></li>
       <li><a href="#q2">Q2 · Rohan's 20-day history</a></li>
-      <li><a href="#q3">Q3 · "We can't lose more than ₹5 crore"</a></li>
+      <li><a href="#q3">Q3 · "We can't lose more than ₹8 crore"</a></li>
       <li><a href="#q4">Q4 · Monte Carlo at a PMS</a></li>
       <li><a href="#q5">Q5 · An NBFC's three questions</a></li>
       <li><a href="#q6">Q6 · Two desks, one bank</a></li>
@@ -126,16 +131,16 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 
   <h3 id="q3">Q3 · 5 marks</h3>
   <p class="q-meta">L4 · 2.1 What VaR is not, 2.2 ES</p>
-  <div class="q-text"><p>At a board meeting of Narmada Bank (hypothetical), the treasury head says: "Our trading book has a 99% one-day VaR of ₹5 crore, so the most we can lose tomorrow is ₹5 crore. We need not worry about anything beyond that." <strong>Correct the statement and explain what extra measure the board should ask for.</strong></p></div>
+  <div class="q-text"><p>At a board meeting of Narmada Bank (hypothetical), the treasury head says: "Our trading book has a 99% one-day VaR of ₹8 crore, so the most we can lose tomorrow is ₹8 crore. Over a 250-day year we should never see a loss above ₹8 crore." <strong>Correct both statements, saying how many days a year the board should expect a loss above ₹8 crore, and explain what extra measure it should ask for.</strong></p></div>
   <div class="answer">
+    <p>Both statements read VaR as a cap. It is a threshold (what VaR is not: <a href="unit2a.html#s2-1d">2.1</a>).</p>
     <ul>
-      <li><strong>What the number really means</strong> (<a href="unit2a.html#s2-1d">2.1</a>): under the model assumptions, losses are expected to exceed ₹5 crore in about 1% of comparable days, roughly 2 or 3 trading days a year.</li>
-      <li><strong>VaR is not</strong> the maximum possible loss, not a guaranteed limit, not a prediction of exactly what will happen, and not a statement that losses cannot exceed it.</li>
-      <li><strong>It holds only under normal market conditions</strong> and depends on the model; in a crash (2008, March 2020) both volatility and correlations jump and the real loss can be many times VaR.</li>
-      <li><strong>What to ask for: Expected Shortfall</strong> (<a href="unit2a.html#s2-2">2.2</a>), the average loss on the days the ₹5 crore is breached. VaR shows where the danger zone starts; ES shows how bad it is.</li>
-      <li><strong>Also ask for stress tests</strong>: losses under a severe but plausible scenario (for example a 2008 repeat), compared with capital.</li>
+      <li><strong>Correct reading:</strong> under the model, losses are expected to exceed ₹8 crore on about 1% of trading days, and when they do the loss can be far larger.</li>
+      <li><strong>Expected breaches:</strong> <span class="m" data-tex="250 \times (1 - 0.99) = 2.5"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">250</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0.99</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2.5</span></span></span></span><!--/m--></span>, so 2 or 3 days a year above ₹8 crore is normal for an accurate model. Zero breaches every year would suggest the model is too conservative (backtesting, <a href="unit4.html#s4-3b">4.3</a>).</li>
+      <li><strong>Model limit:</strong> the figure assumes normal markets; in 2008 or March 2020 volatility and correlations jumped together.</li>
+      <li><strong>Ask for:</strong> Expected Shortfall, the average loss on the breach days (<a href="unit2a.html#s2-2">2.2</a>), plus a stress test of a severe scenario compared with capital (<a href="unit2a.html#s2-5">2.5</a>).</li>
     </ul>
-    <div class="box exam"><span class="box-label">Marking scheme</span><p>Correct interpretation of 99% VaR: 1.5 marks. Two or more "VaR is not" points: 1 mark. Normal-conditions / model limit: 1 mark. ES (and stress test) recommended with reason: 1.5 marks.</p></div>
+    <div class="box exam"><span class="box-label">Marking scheme</span><p>Both statements corrected with the threshold reading: 1.5 marks. 2.5 expected breach days with working: 1.5 marks. Normal-conditions / model limit: 0.5 mark. ES and stress test recommended with reason: 1.5 marks.</p></div>
   </div>
 
   <h3 id="q4">Q4 · 5 marks</h3>

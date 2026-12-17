@@ -31,6 +31,11 @@
     <a class="side-unit" href="qbank-unit3.html"><span class="su-n">Q3</span><span>Unit 3 questions</span></a>
     <a class="side-unit" href="qbank-unit4.html"><span class="su-n">Q4</span><span>Unit 4 questions</span></a>
   </div>
+  <div class="side-group">
+    <h4>Important</h4>
+    <a class="side-unit" href="important.html"><span class="su-n">★</span><span>Classroom assignments</span></a>
+    <a class="side-unit" href="practice.html"><span class="su-n">PQ</span><span>Practice questions</span></a>
+  </div>
 
   <div class="side-group">
     <h4>Section A · 5 marks</h4>
@@ -128,6 +133,7 @@
         <tr><td>DD</td><td>1.3333</td><td>1.0000</td></tr>
       </tbody>
     </table></div>
+    <p class="m-where">Company B is the firm from <a href="#q2">Q2</a>, so its DD is already known; the new work is Company A and the comparison.</p>
     <p><strong>Interpretation:</strong> Company A is safer. Both firms have the same cushion relative to assets (20%), so the difference comes entirely from volatility: A's assets wobble less (15% vs 20%), so its cushion is worth 1.33 standard deviations against B's 1.00. Higher DD means lower EDF.</p>
     <div class="box exam"><span class="box-label">Marking scheme</span><p>Each DD correct: 1.5 marks each (3 marks). Correct choice: 1 mark. Explaining that volatility drives the difference: 1 mark.</p></div>
   </div>
@@ -193,9 +199,10 @@
   <p class="q-meta">L5 · 2.9 Structural vs reduced-form models</p>
   <div class="q-text"><p>At a hypothetical Delhi-based bank, the corporate credit desk uses KMV distance to default for listed borrowers. The bond trading desk prices corporate bonds and CDS from hazard rates backed out of credit spreads. The desk heads argue about which approach is "correct". <strong>Explain the difference between structural and reduced-form credit risk models and advise which desk should use which.</strong></p></div>
   <div class="answer">
+    <p>Full comparison table: <a href="unit2b.html#s2-9d">2.9</a>. Exam points:</p>
     <ul>
-      <li><strong>Structural (Merton 1974, KMV):</strong> default happens when asset value falls below debt at maturity. It models the balance sheet: asset value, volatility and default point give DD and EDF. Question asked: "Will the company's assets fall below its debt obligations?"</li>
-      <li><strong>Reduced-form:</strong> default is a random, unpredictable jump event driven by a hazard rate λ. It does not model why the firm defaults; it reads λ from credit spreads, ratings and interest rates (spread ≈ λ × LGD). Question asked: "What is the probability of default in the next 1, 2 or 5 years?"</li>
+      <li><strong>Structural (Merton 1974, KMV):</strong> default when asset value falls below debt; balance-sheet inputs (asset value, volatility, default point) give DD and EDF.</li>
+      <li><strong>Reduced-form:</strong> default is a random jump driven by a hazard rate λ read from spreads (spread ≈ λ × LGD); it does not explain why the firm defaults.</li>
       <li><strong>Inputs:</strong> structural needs equity prices and balance sheet data; reduced-form needs traded bond or CDS prices.</li>
       <li><strong>Advice:</strong> the corporate desk should keep KMV, because it monitors listed borrowers daily from share prices and explains the cause of risk (thin cushion, rising volatility). The trading desk should keep the reduced-form approach, because bond and CDS pricing must be consistent with market spreads. Neither is "correct": they answer different questions, and comparing them is a useful cross-check.</li>
     </ul>
