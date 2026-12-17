@@ -1064,3 +1064,10 @@ li > .cue, td > .cue, th > .cue, .dg-box > .cue, .dg-cell > .cue { margin: .4rem
 .dg-mx { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .35rem; row-gap: .3rem; align-items: stretch; }
 .dg-mx-y { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; font-size: 12px; font-weight: 650; color: var(--ink-soft); padding: 0 .1rem; }
 .dg-mx-x { text-align: center; font-size: 12px; font-weight: 650; color: var(--ink-soft); padding-left: 1.6rem; }
+
+/* formulas (KaTeX, pre-rendered by _build/scripts/render_math.js) */
+.m-d { margin: .9rem 0; padding: .8rem 1rem; background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 8px; overflow-x: auto; overflow-y: hidden; }
+.m-d .katex-display { margin: 0; }
+.m .katex { font-size: 1.05em; }
+.m-d .katex { font-size: 1.12em; }
+.m-where { font-size: 13.5px; color: var(--ink-soft); margin: -.4rem 0 1rem; }

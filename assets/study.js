@@ -11,7 +11,7 @@
 
 (function () {
   var page = location.pathname.split('/').pop() || 'index.html';
-  var KEY = 'bpsm:';
+  var KEY = 'qrpm:';
   var store = {
     get: function (k) { try { return localStorage.getItem(KEY + k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(KEY + k, v); } catch (e) {} },
@@ -70,7 +70,7 @@
       var el = node && (node.nodeType === 1 ? node : node.parentNode);
       return el && el.closest ? el.closest('.topic') : null;
     }
-    function skipped(t) { var p = t.parentNode; return !p || !!p.closest('button, .done-bar, .hl-pop, .hl-panel, .cue'); }
+    function skipped(t) { var p = t.parentNode; return !p || !!p.closest('button, .done-bar, .hl-pop, .hl-panel, .cue, .katex'); }
     function textNodes(root) {
       var out = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
       while ((n = w.nextNode())) if (!skipped(n)) out.push(n);
@@ -100,7 +100,7 @@
         if (e < len) t.splitText(e);
         var mid = s > 0 ? t.splitText(s) : t;
         if (!mid.textContent.trim()) return;
-        if (mid.parentNode.closest && mid.parentNode.closest('svg')) return; // marks cannot render inside SVG charts
+        if (mid.parentNode.closest && mid.parentNode.closest('svg, .katex')) return; // marks cannot render inside SVG charts
         var m = document.createElement('mark');
         m.className = 'hl hl-' + h.c;
         m.setAttribute('data-hid', h.id);
