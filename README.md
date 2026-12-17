@@ -1,6 +1,6 @@
-# Business Policy & Strategic Management: Mid-sem Study Guide
+# Quantitative Risk & Portfolio Management (COM403F-8): Study Guide
 
-A study site for the BPSM mid-semester exam (Units 1 and 2), built from the class notes first and the prescribed textbooks second.
+A study site for QRPM, Units 1 to 4 (Unit 5 to follow), with case-study question banks.
 
 **Live site:** https://swas204.github.io/bpsm-notes-x7q4/
 
@@ -8,17 +8,14 @@ A study site for the BPSM mid-semester exam (Units 1 and 2), built from the clas
 
 | Page | Covers |
 |---|---|
-| `index.html` | Start here: syllabus checklist, how the units fit together, exam tips |
-| `unit1.html` | 1.1 to 1.7: business policy, evolution of SM, strategy concepts, levels of strategy, strategic intent, fit and flexibility, sustainability and governance |
-| `unit2a.html` | 2.1 to 2.5: environmental scanning, PESTEL, Five Forces, industry life cycle, competitor analysis and benchmarking |
-| `unit2b.html` | 2.6 to 2.11: internal environment, RBV, value chain, core competencies, VRIO, SWOT and gap analysis |
-| `qbank-unit1.html` | Unit 1 question bank (5, 10 and 15-mark questions with model answers) |
-| `qbank-unit2.html` | Unit 2 question bank |
+| `index.html` | Start here: course map, formula sheet, syllabus checklist, exam tips |
+| `unit1.html` | Foundations: risk framework, types of risk, risk factors, MPT history, expectation/variance/covariance, Sharpe and Treynor |
+| `unit2a.html` | VaR, Expected Shortfall, historical/parametric/Monte Carlo, correlation and aggregation, stress testing |
+| `unit2b.html` | Credit risk (CreditMetrics, KMV, structural/reduced form, Z-score) and liquidity risk (gap, LCR, NSFR) |
+| `unit3.html` | Mean-variance, efficient frontier, CML, risk budgeting, factor models, active vs passive, Black–Litterman, Bayesian, alternatives |
+| `unit4.html` | Attribution, risk-adjusted returns, backtesting, stress tests, ERM, model risk, LTCM and 2008 |
+| `qbank-unit*.html` | Case-study questions with worked answers and marking schemes |
 
 ## Reading tools
 
-Mark sections as done, filter to undone only, hide the sidebar, and switch between dark and light themes. Progress is saved in your browser.
-
-## Sources
-
-Class notes, then Wheelen, Hunger, Hoffman & Bamford, *Strategic Management and Business Policy*; Grant, *Contemporary Strategy Analysis*; and Hill, Schilling & Jones, *Strategic Management: Theory and Cases*. Each section names its source.
+Highlight text, add memory cues, mark sections as done, filter to undone only, and switch between dark and light themes. Progress is saved in your browser.
