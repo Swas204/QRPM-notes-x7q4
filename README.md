@@ -1,6 +1,6 @@
 # Quantitative Risk & Portfolio Management (COM403F-8): Study Guide
 
-A study site for QRPM, Units 1 to 4 (Unit 5 to follow), with case-study question banks.
+A study site for QRPM, all 5 units, with case-study question banks, classroom assignments and practice questions.
 
 **Live site:** https://swas204.github.io/bpsm-notes-x7q4/
 
@@ -10,10 +10,13 @@ A study site for QRPM, Units 1 to 4 (Unit 5 to follow), with case-study question
 |---|---|
 | `index.html` | Start here: course map, formula sheet, syllabus checklist, exam tips |
 | `unit1.html` | Foundations: risk framework, types of risk, risk factors, MPT history, expectation/variance/covariance, Sharpe and Treynor |
-| `unit2a.html` | VaR, Expected Shortfall, historical/parametric/Monte Carlo, correlation and aggregation, stress testing |
+| `unit2a.html` | VaR, Expected Shortfall, historical/parametric/Monte Carlo, stress testing |
 | `unit2b.html` | Credit risk (CreditMetrics, KMV, structural/reduced form, Z-score) and liquidity risk (gap, LCR, NSFR) |
-| `unit3.html` | Mean-variance, efficient frontier, CML, risk budgeting, factor models, active vs passive, Black–Litterman, Bayesian, alternatives |
-| `unit4.html` | Attribution, risk-adjusted returns, backtesting, stress tests, ERM, model risk, LTCM and 2008 |
+| `unit3.html` | Mean-variance, efficient frontier, CML, active vs passive, Black-Litterman, Bayesian (risk budgeting, factor models, alternatives in brief) |
+| `unit4.html` | Attribution, risk-adjusted returns, backtesting, stress tests, ERM, LTCM and 2008, financial reforms (model risk in brief) |
+| `unit5.html` | Ethics, governance and risk culture, regulation (Basel III/IV, RBI, SEBI), behavioural risk, ESG, capstone portfolio project |
+| `important.html` | Classroom assignments with answers |
+| `practice.html` | Practice questions with answers |
 | `qbank-unit*.html` | Case-study questions with worked answers and marking schemes |
 
 ## Reading tools

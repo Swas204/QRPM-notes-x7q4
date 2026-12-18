@@ -1071,3 +1071,15 @@ li > .cue, td > .cue, th > .cue, .dg-box > .cue, .dg-cell > .cue { margin: .4rem
 .m .katex { font-size: 1.05em; }
 .m-d .katex { font-size: 1.12em; }
 .m-where { font-size: 13.5px; color: var(--ink-soft); margin: -.4rem 0 1rem; }
+
+/* formula readability */
+.m-d { padding: 1rem 1.2rem; line-height: 1.6; }
+.m-d .katex { font-size: 1.22em; }
+.m .katex { font-size: 1.08em; }
+.m-d .katex .mfrac .frac-line { border-bottom-width: 0.06em; }
+.m-d .katex .mfrac { padding: 0 .15em; }
+.m-words { font-weight: 600; color: var(--ink); background: var(--accent-soft); border: 1px solid var(--rule); border-radius: 8px 8px 0 0; padding: .55rem 1rem; margin: .9rem 0 0; font-size: 14.5px; }
+.m-words + .m-d { margin-top: 0; border-top-left-radius: 0; border-top-right-radius: 0; }
+dl.m-where { display: grid; grid-template-columns: max-content 1fr; gap: .25rem .9rem; margin: .2rem 0 1.1rem; font-size: 13.5px; color: var(--ink-soft); }
+dl.m-where dt { font-weight: 600; color: var(--ink); }
+dl.m-where dd { margin: 0; }
