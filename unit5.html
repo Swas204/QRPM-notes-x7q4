@@ -100,7 +100,7 @@
   <header class="masthead">
     <div class="mh-eyebrow">Unit 5 · 6 sections</div>
     <h1>Ethics, Regulation and Behavioural Aspects of Risk Management</h1>
-    <p class="mh-sub">The numbers in Units 1 to 4 do not make decisions; people do. This unit asks how to make risk decisions that are quantitatively sound <em>and</em> ethically defensible: honest models, a culture that lets bad news travel upwards, the Basel, RBI and SEBI rulebooks, the biases in our own heads, ESG risks that hit cash flows, and finally a capstone project that pulls it all together.</p>
+    <p class="mh-sub">Ethics in modelling, risk culture, Basel, RBI and SEBI rules, behavioural biases, ESG risk and a capstone portfolio project.</p>
     <div class="mh-meta">
       <span class="chip">Unit 5</span>
       <span class="chip plain">Ethics · risk culture · Basel III/IV · RBI · SEBI · biases · ESG · capstone</span>
@@ -109,10 +109,9 @@
 
   <!-- ============ 5.1 ============ -->
   <h2 class="sec" id="s5-1"><span class="num">5.1</span>Ethical Principles in Quantitative Modelling</h2>
-  <p>Your credit model is 94% accurate. It also quietly rejects almost every applicant from three pin codes. Is it a good model? The maths says yes. Ethics says: look again.</p>
 
   <h3 id="s5-1a">A decision system, not a formula</h3>
-  <p>A risk number is never just a formula. It is the end of a chain, and each link can go wrong:</p>
+  <p>A risk number is the end of a chain; each link can go wrong:</p>
   <figure class="dia">
     <figcaption>The risk decision chain</figcaption>
   <div class="dg">
@@ -129,7 +128,7 @@
     </div>
   </div>
   </figure>
-  <p>Each theme of this unit asks a different question about that chain:</p>
+  <p>Each theme asks one question about that chain:</p>
   <div class="tbl-scroll"><table>
     <thead><tr><th>Lens</th><th>The question it asks</th><th>Home</th></tr></thead>
     <tbody>
@@ -140,12 +139,13 @@
       <tr><td>ESG</td><td>Which sustainability factors can change cash flows, volatility or tail risk?</td><td><a href="#s5-5">5.5</a></td></tr>
     </tbody>
   </table></div>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>A model output is an input to judgement, not a substitute for judgement.</p>
-  </div>
-  <p><strong>What "ethics" means here.</strong> Ethics is the set of moral principles that guide what is right, fair and responsible in financial decisions. It goes beyond legal compliance: it is about right versus wrong practice, not just what the law allows. Ethics builds trust and reputation, keeps employee morale up, reduces risk and supports long-term success. <strong>Governance</strong> is the structures, roles and processes through which decisions are directed, monitored and held accountable. <strong>Financial risk</strong> is the possibility of loss or harm from credit, market, liquidity, operational, conduct or strategic exposures. The link: <em>ethical conduct shapes risk choices; governance makes those choices visible, controlled and accountable.</em></p>
-  <p>Ethical failures show up inside every risk family you have met so far:</p>
+  <ul>
+    <li><strong>Ethics:</strong> moral principles for what is right, fair and responsible in financial decisions; goes beyond legal compliance.</li>
+    <li><strong>Governance:</strong> structures, roles and processes that direct, monitor and hold decisions accountable.</li>
+    <li><strong>Financial risk:</strong> possible loss from credit, market, liquidity, operational, conduct or strategic exposures.</li>
+  </ul>
+  <p>Ethics shapes risk choices; governance makes them visible, controlled and accountable.</p>
+  <p>Where ethics enters each risk type:</p>
   <div class="tbl-scroll"><table>
     <thead><tr><th>Risk type</th><th>Where ethics enters</th></tr></thead>
     <tbody>
@@ -159,7 +159,7 @@
   </table></div>
 
   <h3 id="s5-1b">Principles of ethical modelling</h3>
-  <p>Six principles for anyone who builds or uses a quantitative model:</p>
+  <p>Six principles:</p>
   <div class="dg">
   <div class="dg-cols c3">
     <div class="dg-box"><b>Accuracy and integrity</b><span>Use reliable, relevant and traceable data. Do not manipulate records, valuations or disclosures.</span></div>
@@ -170,13 +170,13 @@
     <div class="dg-box"><b>Proportionality</b><span>Match model complexity to the importance of the decision and the capability of the user.</span></div>
   </div>
   </div>
-  <p>Two more complete the picture for finance professionals: <strong>honesty</strong> (say what the numbers really show) and <strong>professional competence</strong> (use sound analysis, challenge assumptions and escalate concerns).</p>
+  <p>Also: <strong>honesty</strong> (say what the numbers show) and <strong>professional competence</strong> (challenge assumptions, escalate concerns).</p>
   <div class="m-d" data-tex="\text{Ethical modelling} = \text{sound method} + \text{responsible use} + \text{explainable limits}"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">Ethical modelling</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord">sound method</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">responsible use</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">explainable limits</span></span></span></span></span></span><!--/m--></div>
   <dl class="m-where"><dt>Sound method</dt><dd>correct data and estimation</dd><dt>Responsible use</dt><dd>the output is applied to the decision it was built for</dd><dt>Explainable limits</dt><dd>users know when the model should not be trusted</dd></dl>
-  <p><strong>Quick check:</strong> can a model be accurate but unethical? Yes. A credit score that predicts default well but uses pin code as a stand-in for a protected group is accurate and unfair. Accuracy is a statistical property; ethics is about how, and on whom, the model is used.</p>
+  <p><strong>Quick check:</strong> can a model be accurate but unethical? Yes: a credit score that uses pin code as a stand-in for a protected group can predict well and still be unfair.</p>
 
   <h3 id="s5-1c">Model lifecycle: where ethical risk enters</h3>
-  <p>Ethical risk is not a one-time check at the end. It enters at every stage of a model's life:</p>
+  <p>Ethical risk enters at every stage:</p>
   <figure class="dia">
     <figcaption>Seven stages of the model lifecycle and the ethical question at each</figcaption>
   <div class="dg">
@@ -199,10 +199,10 @@
     <div class="dg-loop">↺ Ethical review must continue after a model goes live</div>
   </div>
   </figure>
-  <p>The control machinery for stages 5 to 7 (independent validation, model inventory, tiering, the three lines and SR 11-7) is taught in <a href="unit4.html#s4-6">4.6</a>. What this unit adds is the <em>ethical question</em> at each stage, and "whose objective?" at framing is the easiest to forget. A collections model built only to maximise recoveries may also maximise pressure on the most vulnerable borrowers.</p>
+  <p>Controls for stages 5 to 7 are in <a href="unit4.html#s4-6">4.6</a>. Framing example: a collections model built only to maximise recoveries may pressure the most vulnerable borrowers.</p>
 
   <h3 id="s5-1d">Quantitative failure modes</h3>
-  <p>Six ways a model can look clever and still be wrong:</p>
+  <p>Six failure modes:</p>
   <div class="tbl-scroll"><table>
     <thead><tr><th>Failure mode</th><th>What happens</th><th>In plain words</th></tr></thead>
     <tbody>
@@ -214,35 +214,27 @@
       <tr><td>Proxy risk</td><td>A variable appears predictive but embeds an unfair or unstable relationship.</td><td>Pin code quietly standing in for income group or community.</td></tr>
     </tbody>
   </table></div>
-  <p>How to test for overfitting with in-sample and out-of-sample data, and how VaR backtesting works, is in <a href="unit4.html#s4-3">4.3</a>; a model answer on overfitting is in <a href="important.html#i15">the classroom assignments</a>.</p>
-  <div class="box key">
-    <span class="box-label">Key takeaway</span>
-    <p>A model is only as credible as its data, design and validation.</p>
-  </div>
+  <p>Overfitting tests and VaR backtesting: <a href="unit4.html#s4-3">4.3</a>. Model answer on overfitting: <a href="important.html#i15">classroom assignments</a>.</p>
 
   <h3 id="s5-1e">Mini case 1: the impressive back-test</h3>
   <div class="box eg">
     <span class="box-label">You decide · 28% a year?</span>
-    <p>A fund analyst builds a strategy using 8 years of historical prices. The model tests <strong>400 parameter combinations</strong> and reports a <strong>28% annualised return</strong>. Transaction costs, taxes and market impact are excluded. The best parameters are chosen using the <strong>entire sample</strong>. The analyst presents only the winning back-test to the investment committee.</p>
+    <p>8 years of prices; <strong>400 parameter combinations</strong> tested; reported <strong>28% annualised return</strong>. No transaction costs, taxes or market impact. Best parameters chosen on the <strong>entire sample</strong>; only the winning back-test shown to the committee.</p>
     <p><strong>Is this misconduct, poor practice, or both?</strong></p>
     <div class="answer">
       <p><strong>Both.</strong> Count the problems:</p>
       <ul>
-        <li><strong>Data snooping:</strong> test 400 rules that have no real skill at a 5% significance level and about <span class="m" data-tex="400 \times 0.05 = 20"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">400</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.05</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span><!--/m--></span> of them will look "significant" by pure luck (assuming the tests are independent). The winner may simply be the luckiest of 20 flukes.</li>
-        <li><strong>Overfitting:</strong> parameters chosen on the whole sample leave no out-of-sample period to check them on.</li>
-        <li><strong>Unrealistic returns:</strong> no costs, taxes or market impact, so the 28% cannot actually be earned.</li>
-        <li><strong>Cherry-picking (the ethical failure):</strong> hiding the 399 losing trials breaks transparency and honesty. The committee is misled even if every number shown is arithmetically right.</li>
+        <li><strong>Data snooping:</strong> at 5% significance about <span class="m" data-tex="400 \times 0.05 = 20"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">400</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.05</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span><!--/m--></span> of 400 skill-free rules look "significant" by luck (independent tests).</li>
+        <li><strong>Overfitting:</strong> no out-of-sample period left to check the parameters.</li>
+        <li><strong>Unrealistic returns:</strong> no costs, so 28% cannot be earned.</li>
+        <li><strong>Cherry-picking (ethical failure):</strong> hiding the 399 losing trials misleads the committee.</li>
       </ul>
-      <p><strong>Fix:</strong> disclose the number of trials, hold back an out-of-sample period, include costs, and let an independent validator rerun it.</p>
+      <p><strong>Fix:</strong> disclose trials, hold out a test period, include costs, independent rerun.</p>
     </div>
-  </div>
-  <div class="box warn">
-    <span class="box-label">Common trap</span>
-    <p>A beautiful back-test can be a product of overfitting, not investment skill.</p>
   </div>
 
   <h3 id="s5-1f">Ethical use of AI in finance</h3>
-  <p>AI now sits inside fraud screens, credit scoring and customer support. Same ethics, bigger scale:</p>
+  <p>AI in finance: benefits, concerns and controls.</p>
   <div class="dg">
   <div class="dg-cols c3">
     <div class="dg-box good left"><b>Potential benefits</b><ul><li>Faster fraud detection</li><li>Better credit-risk signals</li><li>Process automation</li><li>Customer support and analytics</li></ul></div>
@@ -250,10 +242,10 @@
     <div class="dg-box left"><b>Governance controls</b><ul><li>Human review for high-impact decisions</li><li>Model validation and monitoring</li><li>Data quality and access controls</li><li>Explainability and audit trails</li><li>Vendor and cyber-risk assessment</li></ul></div>
   </div>
   </div>
-  <p>In India, the RBI's <strong>FREE-AI</strong> report (Framework for Responsible and Ethical Enablement of AI in the financial sector, 13 August 2025) sets out <strong>seven guiding principles</strong> for responsible and ethical AI in finance. The direction is clear: a bank cannot blame "the algorithm" for an unfair decision; a human owner stays accountable.</p>
+  <p>RBI <strong>FREE-AI</strong> report (13 August 2025): <strong>seven guiding principles</strong> for responsible AI in finance. A human owner stays accountable.</p>
 
   <h3 id="s5-1g">An ethical decision routine</h3>
-  <p>When a decision feels uncomfortable, slow it down into four steps:</p>
+  <p>Four steps:</p>
   <div class="dg">
     <div class="dg-flow">
       <div class="dg-box"><b>1. Identify the issue</b><span>Who could be harmed? Which principle is at stake?</span></div>
@@ -265,15 +257,15 @@
       <div class="dg-box accent"><b>4. Make the decision</b></div>
     </div>
   </div>
-  <p><strong>Leadership</strong> makes the routine stick: leaders set standards, lead by example and ensure accountability. The usual <strong>pressures</strong> against it are profit pressure, competition and cultural differences. <strong>Digital ethics</strong> adds three modern issues: data privacy, AI bias and cybersecurity. Typical ethical issues to watch for: misleading advertising, insider trading, pollution, bribery and data misuse.</p>
-  <div class="box exam">
-    <span class="box-label">Exam tip</span>
-    <p>For "ethics in modelling", list the six principles, then walk one model through the seven lifecycle stages naming the ethical risk at each.</p>
-  </div>
+  <ul>
+    <li><strong>Leadership:</strong> sets standards, leads by example, ensures accountability.</li>
+    <li><strong>Pressures against ethics:</strong> profit, competition, cultural differences.</li>
+    <li><strong>Digital ethics:</strong> data privacy, AI bias, cybersecurity.</li>
+    <li><strong>Typical issues:</strong> misleading advertising, insider trading, pollution, bribery, data misuse.</li>
+  </ul>
 
   <!-- ============ 5.2 ============ -->
   <h2 class="sec" id="s5-2"><span class="num">5.2</span>Risk Culture and Governance</h2>
-  <p>It is 6 pm on the last day of the quarter. Your star fund manager is over the sector limit, the position is up 22%, and bonuses are set tomorrow. Nobody is watching. What happens next is your firm's risk culture.</p>
 
   <h3 id="s5-2a">What risk culture is</h3>
   <div class="box def">
@@ -288,14 +280,14 @@
       <tr><td>Learns from near misses</td><td>Normalises limit breaches</td></tr>
     </tbody>
   </table></div>
-  <p><strong>Governance</strong> defines authority, accountability, oversight and reporting. <strong>Risk appetite</strong> translates strategy into boundaries: limits, triggers and tolerances (defined in <a href="unit1.html#s1-2d">1.2</a>). Culture decides whether people respect those boundaries when no one is looking.</p>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>Risk culture is revealed by what people do when targets and controls conflict.</p>
-  </div>
+  <ul>
+    <li><strong>Governance:</strong> authority, accountability, oversight and reporting.</li>
+    <li><strong>Risk appetite:</strong> strategy turned into limits, triggers and tolerances (<a href="unit1.html#s1-2d">1.2</a>).</li>
+    <li><strong>Culture:</strong> decides whether people respect those limits.</li>
+  </ul>
 
   <h3 id="s5-2b">Governance architecture: who is responsible?</h3>
-  <p>The three lines model (business owns risk, risk and compliance challenge, internal audit assures) is drawn in <a href="unit4.html#s4-6b">4.6</a>, and the governance cycle in <a href="unit1.html#s1-2c">1.2</a>. The new angle here is the full chain of authority from the board downwards:</p>
+  <p>Three lines model: <a href="unit4.html#s4-6b">4.6</a>; governance cycle: <a href="unit1.html#s1-2c">1.2</a>. Chain of authority:</p>
   <figure class="dia">
     <figcaption>Governance architecture in a financial institution</figcaption>
   <div class="dg"><div class="dg-flow v">
@@ -310,7 +302,7 @@
     <div class="dg-box soft"><b>Internal audit</b><span>Independent assurance on governance, controls and risk processes; reports weaknesses to the board and tracks remediation</span></div>
   </div></div>
   </figure>
-  <p>On top of these, <strong>external auditors and regulators</strong> provide additional assurance and supervisory challenge. Three rules make the structure work:</p>
+  <p><strong>External auditors and regulators</strong> add assurance and supervisory challenge. Three rules:</p>
   <ul>
     <li><strong>Independence:</strong> risk functions must be able to escalate without commercial retaliation.</li>
     <li><strong>Clear reporting lines:</strong> no gaps in accountability.</li>
@@ -318,7 +310,7 @@
   </ul>
 
   <h3 id="s5-2c">Risk appetite: turning words into measurable limits</h3>
-  <p>"We have a moderate risk appetite" means nothing until it becomes numbers. An example investment mandate:</p>
+  <p>Example mandate:</p>
   <div class="tbl-scroll"><table>
     <thead><tr><th>Limit</th><th>Value (illustrative)</th><th>What it guards against</th></tr></thead>
     <tbody>
@@ -330,7 +322,7 @@
       <tr><td>Stress loss trigger</td><td>Loss under a defined shock must stay within approved tolerance</td><td>Extreme events (stress testing: <a href="unit2a.html#s2-5b">2.5</a>)</td></tr>
     </tbody>
   </table></div>
-  <p>A limit only matters if a breach sets off a fixed sequence:</p>
+  <p>Escalation after a breach:</p>
   <figure class="dia">
     <figcaption>Escalation route after a limit breach</figcaption>
   <div class="dg">
@@ -349,33 +341,23 @@
     </div>
   </div>
   </figure>
-  <div class="box key">
-    <span class="box-label">Key takeaway</span>
-    <p>A limit without an escalation process is only a number.</p>
-  </div>
 
   <h3 id="s5-2d">Mini case 3: the profitable limit breach</h3>
   <div class="box eg">
     <span class="box-label">You decide · sell the winner?</span>
-    <p>A portfolio manager exceeds the approved sector limit by <strong>6 percentage points</strong> (with a 25% limit, the sector is at 31%). The position has gained <strong>22%</strong> and is the quarter's top contributor. The manager delays reporting, expecting the exposure to fall after a rally. The risk officer learns of the breach from a routine dashboard <strong>two days later</strong>.</p>
+    <p>Sector limit 25%; manager at 31% (<strong>6 percentage points</strong> over). Position up <strong>22%</strong>, top contributor. Manager delays reporting; risk officer finds it on a dashboard <strong>two days later</strong>.</p>
     <p><strong>Should the position be sold immediately?</strong></p>
     <div class="answer">
-      <p>Separate two questions.</p>
       <ul>
-        <li><strong>The position:</strong> it must come back within the limit, but through the escalation route (notify, explain, mitigate, document, close), not necessarily a fire sale. The committee can approve an orderly reduction over a short, defined period. What it cannot do is ignore it.</li>
-        <li><strong>The conduct:</strong> the real failure is the two-day silence. The manager decided alone to run an unauthorised risk. That is a governance breach whatever the profit, and it should be recorded and reflected in the manager's assessment.</li>
+        <li><strong>The position:</strong> bring it back within the limit through the escalation route; an orderly, approved reduction is fine, ignoring it is not.</li>
+        <li><strong>The conduct:</strong> the two-day silence is a governance breach whatever the profit; record it in the manager's assessment.</li>
       </ul>
-      <p>If the firm praises the profit, every manager learns that limits are optional when you are winning. The next breach may be a loser.</p>
     </div>
   </div>
-  <div class="box warn">
-    <span class="box-label">Common trap</span>
-    <p>Performance does not retrospectively legitimise an unauthorised risk. Judge the decision, not the outcome.</p>
-  </div>
-  <p><strong>Quick check:</strong> should a profitable manager be excused for repeated limit breaches? No. Repeated breaches show the limits are not working; excusing them signals that profit buys permission.</p>
+  <p><strong>Quick check:</strong> excuse a profitable manager's repeated breaches? No; it signals that profit buys permission.</p>
 
   <h3 id="s5-2e">Three governance failures and their lessons</h3>
-  <p>Three cases, each a different way culture and governance break down. (SVB's liquidity mechanics are in <a href="unit2b.html#s2-11a">2.11</a>; here we look only at governance.)</p>
+  <p>Three cases (SVB liquidity mechanics: <a href="unit2b.html#s2-11a">2.11</a>):</p>
   <div class="dg">
   <div class="dg-cols c3">
     <div class="dg-box left"><b>Wells Fargo · sales pressure and fake accounts</b><span>Employees opened unauthorised customer accounts to meet aggressive sales targets.</span><ul><li><b>Failure:</b> misconduct and customer harm, weak challenge to the sales culture, poor escalation of warning signs, reputational and regulatory damage</li><li><b>Lesson:</b> reward responsible outcomes, monitor complaints and unusual activity, protect whistle-blowers; the board must test culture as well as results</li></ul></div>
@@ -383,15 +365,11 @@
     <div class="dg-box left"><b>Silicon Valley Bank · interest-rate and liquidity risk</b><span>A concentrated depositor base and large holdings of longer-duration securities left it vulnerable when rates rose and deposits moved rapidly.</span><ul><li><b>Gaps:</b> interest-rate risk measurement, liquidity stress testing, deposit concentration monitoring, contingency funding plans, timely board escalation</li><li><b>Lesson:</b> risk models are not enough; boards need clear, timely information and management must act before stress becomes a crisis</li></ul></div>
   </div>
   </div>
-  <p>Discussion questions worth preparing: Can a target-driven culture turn ordinary employees into sources of conduct risk (Wells Fargo)? Is it responsible to finance a client when total exposure is not fully understood (Archegos)?</p>
+  <p>Discussion: can a target-driven culture create conduct risk (Wells Fargo)? Is it responsible to finance a client whose total exposure is unclear (Archegos)?</p>
 
   <h3 id="s5-2f">Third parties and a practical framework</h3>
-  <p>Banks now depend on cloud providers, fintech partners and outsourced IT. European supervisors flagged this in November 2026: the ECB's supervisory priorities highlight ICT security, cyber resilience, third-party risk and AI governance, and the ECB reported that around <strong>40% of incidents</strong> reported under the EU's DORA rules originated from third-party providers. The European Banking Authority's risk assessment also named technology-driven fraud and dependence on providers as material concerns.</p>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>Outsourcing technology does not outsource accountability.</p>
-  </div>
-  <p>Putting the pieces together gives a six-step ethical risk-governance framework:</p>
+  <p>ECB (November 2026): about <strong>40% of incidents</strong> under the EU's DORA rules came from third-party providers. Outsourced IT is still the bank's risk.</p>
+  <p>Six-step ethical risk-governance framework:</p>
   <figure class="dia">
     <figcaption>A practical ethical risk-governance framework</figcaption>
   <div class="dg">
@@ -411,31 +389,26 @@
     <div class="dg-loop">↺ Review feeds the next round of identification</div>
   </div>
   </figure>
-  <p>Notice step 3: an ordinary risk process asks "is it within appetite?"; the ethical version also asks "is it fair, is it disclosed, is anyone conflicted?". The general ERM frameworks this sits beside (COSO, ISO 31000) are in <a href="unit4.html#s4-5e">4.5</a>.</p>
+  <p>Step 3 adds ethics: is it fair, disclosed, free of conflicts? COSO and ISO 31000: <a href="unit4.html#s4-5e">4.5</a>.</p>
 
   <h3 id="s5-2g">Activity: the loan approval dilemma</h3>
   <div class="box eg">
     <span class="box-label">You decide · renew quietly?</span>
-    <p>A large borrower is politically influential and contributes significantly to the bank's loan portfolio. The credit team identifies weak cash flows and a breach of internal lending norms. Senior management asks the team to renew the facility <em>without highlighting the risk in the board report</em>.</p>
+    <p>Large, politically influential borrower. Credit team finds weak cash flows and a breach of lending norms. Senior management asks for renewal <em>without flagging the risk in the board report</em>.</p>
     <p>Discuss: (1) Which ethical principles are at stake? (2) What financial risks may be concealed? (3) Who should be informed or consulted? (4) What controls and documentation are required? (5) What should an employee do if pressured to proceed?</p>
     <div class="answer">
       <ol>
-        <li><strong>Principles:</strong> integrity and transparency (the board report would be misleading), accountability (who owns the decision?), fairness (other borrowers would be refused on the same numbers), professional competence (the credit team's job is to flag this).</li>
-        <li><strong>Hidden risks:</strong> credit risk (likely future default), concentration risk (a large single name), conduct and reputational risk (favouritism), regulatory risk (misreporting).</li>
-        <li><strong>Who to tell:</strong> the CRO and the risk function (second line), the board risk or audit committee, compliance; internal audit if the chain is blocked.</li>
-        <li><strong>Controls:</strong> a written credit note recording the norm breach and cash-flow weakness, any exception approved at the right authority with reasons, accurate board reporting, close monitoring of the account.</li>
-        <li><strong>If pressured:</strong> put the concern in writing, escalate through the reporting line and then through the speak-up channel. Do not sign a misleading report.</li>
+        <li><strong>Principles:</strong> integrity, transparency, accountability, fairness, professional competence.</li>
+        <li><strong>Hidden risks:</strong> credit, concentration, conduct and reputational, regulatory (misreporting).</li>
+        <li><strong>Who to tell:</strong> CRO and risk function, board risk or audit committee, compliance; internal audit if blocked.</li>
+        <li><strong>Controls:</strong> written credit note on the breach, exception approved at the right authority, accurate board report, close monitoring.</li>
+        <li><strong>If pressured:</strong> put it in writing, escalate, use the speak-up channel; do not sign a misleading report.</li>
       </ol>
     </div>
-  </div>
-  <div class="box exam">
-    <span class="box-label">Exam tip</span>
-    <p>For a culture case: name the failure (incentives, silence, weak challenge), map who should have acted in the governance chain, and finish with the escalation route.</p>
   </div>
 
   <!-- ============ 5.3 ============ -->
   <h2 class="sec" id="s5-3"><span class="num">5.3</span>Regulatory Frameworks: Basel III/IV, RBI, SEBI</h2>
-  <p>A bank, a mutual fund and a listed cement company walk into a regulator's office. Do they meet the same regulator? No, and citing the wrong rulebook is one of the easiest ways to lose marks.</p>
 
   <h3 id="s5-3a">Who does what in India?</h3>
   <div class="tbl-scroll"><table>
@@ -446,14 +419,10 @@
       <tr><td><strong>Basel Committee</strong></td><td>International standards for bank capital, liquidity and supervision, implemented through domestic rules</td></tr>
     </tbody>
   </table></div>
-  <p>Basel standards are not a single global statute; they work only once a national regulator (in India, the RBI) writes them into domestic rules. Listed companies, banks, brokers, mutual funds and portfolio managers may each face a different rulebook. A listed bank faces both: RBI for its capital, SEBI for its listing disclosures.</p>
-  <div class="box warn">
-    <span class="box-label">Common trap</span>
-    <p>Always identify the regulated entity and the activity before citing a rule.</p>
-  </div>
+  <p>Basel standards apply only once a national regulator (RBI in India) writes them into domestic rules. A listed bank faces both: RBI for capital, SEBI for listing disclosures.</p>
 
   <h3 id="s5-3b">Basel III: the core architecture</h3>
-  <p>Basel III's post-2008 story and headline minimums are in <a href="unit4.html#s4-9b">4.9</a>; the three pillars are in <a href="unit4.html#s4-5h">4.5</a>. Here is the whole architecture as six building blocks:</p>
+  <p>Basel III history: <a href="unit4.html#s4-9b">4.9</a>; three pillars: <a href="unit4.html#s4-5h">4.5</a>. Six building blocks:</p>
   <div class="dg">
   <div class="dg-cols c3">
     <div class="dg-box"><b>Capital adequacy</b><span>Absorb unexpected losses; protect depositors and system stability</span></div>
@@ -465,13 +434,9 @@
   </div>
   <div class="dg-note">The first four blocks are about solvency (enough capital); the last two are about liquidity (enough cash).</div>
   </div>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>Solvency and liquidity are different dimensions of bank resilience. A bank can have plenty of capital and still run out of cash.</p>
-  </div>
 
   <h3 id="s5-3c">Capital: the building blocks</h3>
-  <p>Think of bank capital as layers of shock absorber. The best layer takes the hit first while the bank keeps running; the lower layer matters mainly if the bank fails.</p>
+  <p>Capital layers, best quality first:</p>
   <div class="tbl-scroll"><table>
     <thead><tr><th>Layer</th><th>What it is</th></tr></thead>
     <tbody>
@@ -511,14 +476,10 @@
 </svg>
 </div>
   </figure>
-  <div class="box warn">
-    <span class="box-label">Common trap</span>
-    <p>Do not treat an illustrative ratio as a regulatory minimum for every bank or entity. Capital adequacy is a ratio, but its numerator and denominator require careful rule-based construction.</p>
-  </div>
-  <p><strong>Quick check:</strong> does higher regulatory capital always mean a bank is safer? No. The ratio depends on how RWA is measured, capital quality differs across layers, and solvency is not liquidity: a well-capitalised bank can still fail if it cannot meet withdrawals.</p>
+  <p><strong>Quick check:</strong> does more capital always mean safer? No: RWA measurement and capital quality vary, and a well-capitalised bank can still run out of cash.</p>
 
   <h3 id="s5-3d">Basel III final reforms ("Basel IV") and the output floor</h3>
-  <p>"Basel IV" is an industry nickname. The Basel Committee calls these the <strong>final Basel III reforms</strong>. What they do:</p>
+  <p>"Basel IV" is the industry nickname for the <strong>final Basel III reforms</strong>. They:</p>
   <ul>
     <li>Strengthen the <strong>standardised</strong> credit risk, operational risk and market risk frameworks.</li>
     <li>Constrain excessive variability in RWA estimates from banks' <strong>internal models</strong>.</li>
@@ -532,79 +493,58 @@
     <p>A bank's internal models give RWA of ₹600 crore; the standardised approach gives ₹1,000 crore. Capital is ₹120 crore.</p>
     <div class="m-d" data-tex="\begin{aligned} \text{Floor} &amp;= 72.5\% \times 1{,}000 = 725 \\ \text{RWA}_{\text{used}} &amp;= \max(600,\ 725) = 725 \\ \text{Capital ratio} &amp;= \dfrac{120}{725} = 16.55\% \\ &amp;\quad \left(\text{versus } \tfrac{120}{600} = 20.00\% \text{ on models alone}\right) \end{aligned}"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:6.5174em;vertical-align:-3.0087em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:3.5087em;"><span style="top:-5.9902em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord text"><span class="mord">Floor</span></span></span></span><span style="top:-4.4902em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord"><span class="mord text"><span class="mord">RWA</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">used</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-2.5087em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord text"><span class="mord">Capital ratio</span></span></span></span><span style="top:-0.6727em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:3.0087em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:3.5087em;"><span style="top:-5.9902em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">72.5%</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">725</span></span></span><span style="top:-4.4902em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mop">max</span><span class="mopen">(</span><span class="mord">600</span><span class="mpunct">,</span><span class="mspace"> </span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">725</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">725</span></span></span><span style="top:-2.5087em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">725</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">120</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">16.55%</span></span></span><span style="top:-0.6727em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">(</span></span><span class="mord text"><span class="mord">versus </span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">600</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">120</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">20.00%</span><span class="mord text"><span class="mord"> on models alone</span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">)</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:3.0087em;"><span></span></span></span></span></span></span></span></span></span></span></span><!--/m--></div>
     <p class="m-where">where all amounts are in ₹ crore; ratios rounded to two decimals.</p>
-    <p><strong>What it means:</strong> optimistic models can no longer cut capital without limit. Here the floor removed 3.45 percentage points of "model benefit".</p>
+    <p><strong>What it means:</strong> the floor removed 3.45 percentage points of model benefit.</p>
   </div>
-  <p>Domestic implementation dates and transitional arrangements can differ. India's RBI has issued updated directions, and the revised operational-risk framework is scheduled to take effect from <strong>1 April 2027</strong>. Learn the international standard and the domestic implementation separately.</p>
+  <p>Domestic dates can differ; RBI's revised operational-risk framework applies from <strong>1 April 2027</strong>.</p>
 
   <h3 id="s5-3e">RBI: bank risk controls</h3>
   <ul>
-    <li>RBI's Basel III capital regulations apply to specified scheduled commercial banks; exclusions and separate frameworks exist, and different bank classes may have distinct capital frameworks.</li>
+    <li>RBI's Basel III capital regulations apply to specified scheduled commercial banks; other bank classes may have separate frameworks.</li>
     <li>Key areas: regulatory capital, RWA, leverage, capital buffers and <strong>Pillar 3 disclosures</strong>.</li>
-    <li>Prudential directions also address stress testing, governance and risk management (model risk expectations: <a href="unit4.html#s4-6d">4.6</a>).</li>
-    <li>Always use the latest RBI Master Direction or circular and check its scope and effective date.</li>
+    <li>Directions also cover stress testing, governance and risk management (model risk: <a href="unit4.html#s4-6d">4.6</a>).</li>
+    <li>Use the latest Master Direction or circular; check scope and effective date.</li>
   </ul>
-  <p><strong>Fraud risk.</strong> The RBI issued <strong>Fraud Risk Management Directions for commercial banks on 31 July 2026</strong>. They strengthen governance and oversight, early-warning signals and red-flagging of accounts, and address fraud prevention, detection, reporting and staff accountability. Separate 2026 directions cover payments banks and All India Financial Institutions. The message: fraud risk is a board-level governance issue, not merely an operations problem.</p>
-  <p><strong>Proposed digital-banking safeguards (23 November 2026).</strong> The RBI issued <strong>draft amendments</strong> proposing stronger preventive controls for electronic banking transactions, including customer control over digital channels and additional authentication safeguards. The ethical point: banks must design for customer protection, fraud prevention should not rely only on customer vigilance, clear consent and accessible controls matter, and banks must address their own omissions and control failures. Status: draft proposals for public comment, not final rules (as of 24 November 2026).</p>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>Regulatory applicability is entity-specific and time-sensitive: name the entity, the instrument (direction, circular, draft) and its date.</p>
-  </div>
+  <p><strong>Fraud risk:</strong> RBI Fraud Risk Management Directions for commercial banks (<strong>31 July 2026</strong>) cover governance, early-warning signals, red-flagging, reporting and staff accountability. Fraud risk is a board-level issue.</p>
+  <p><strong>Digital-banking safeguards (draft, 23 November 2026):</strong> proposed stronger controls for electronic transactions, including customer control over digital channels and extra authentication. Still draft proposals for public comment.</p>
 
   <h3 id="s5-3f">SEBI: market conduct, disclosure and BRSR Core</h3>
-  <p>SEBI regulates securities markets and registered market intermediaries. Relevant areas include <strong>LODR</strong> (listing obligations and disclosure requirements) disclosures, mutual fund rules, portfolio management and investment-adviser requirements. ESG-related rules include <strong>BRSR / BRSR Core</strong> disclosures and regulation of <strong>ESG Rating Providers</strong>.</p>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>Disclosure is a risk-control mechanism because it reduces information asymmetry. Investors should assess both the information disclosed and the quality, comparability and assurance or assessment behind it.</p>
-  </div>
+  <p>SEBI covers securities markets and intermediaries: <strong>LODR</strong> (listing obligations and disclosure requirements), mutual funds, portfolio managers, investment advisers. ESG rules: <strong>BRSR / BRSR Core</strong> and regulation of <strong>ESG Rating Providers</strong>.</p>
   <div class="box def">
-    <span class="box-label">BRSR and BRSR Core</span>
-    <p><strong>BRSR</strong> = Business Responsibility and Sustainability Report. <strong>BRSR Core</strong> is a focused set of ESG KPIs across <strong>nine attributes</strong>.</p>
+    <span class="box-label">Definition</span>
+    <p class="quote">BRSR Core is a focused set of ESG KPIs across nine attributes.</p>
   </div>
+  <p><strong>BRSR:</strong> Business Responsibility and Sustainability Report, the ESG disclosure report of a listed company.</p>
   <ul>
     <li><strong>2023 framework:</strong> created a phased applicability path for top listed entities.</li>
     <li><strong>March 2025 circular:</strong> made <strong>value-chain</strong> ESG disclosures voluntary from FY 2025-26.</li>
-    <li>SEBI's rules and clarifications have evolved; verify the current LODR Master Circular before compliance decisions.</li>
+    <li>Verify the current LODR Master Circular before compliance decisions.</li>
   </ul>
-  <p>For ESG analysis, distinguish <strong>mandatory issuer reporting</strong> (the company's own disclosures) from <strong>voluntary value-chain reporting</strong> (its suppliers and customers). A gap in the second does not mean the risk is absent.</p>
+  <p>Issuer reporting is mandatory; <strong>value-chain</strong> reporting is voluntary. A gap in value-chain data does not mean the risk is absent.</p>
 
   <h3 id="s5-3h">Regulatory mini case: bank vs listed company</h3>
   <div class="box eg">
     <span class="box-label">You decide · who regulates what?</span>
-    <p>A bank's credit portfolio is exposed to a flood-prone industrial cluster. A listed borrower reports high water consumption and weak climate adaptation. The bank's credit model does not include physical climate exposure. The listed company has BRSR disclosures, but the bank does not translate them into credit analysis.</p>
+    <p>Bank lends to a flood-prone industrial cluster. A listed borrower reports high water use and weak climate adaptation in its BRSR. The bank's credit model ignores physical climate risk and the BRSR data.</p>
     <p><strong>Which regulator's framework is relevant to each entity? What should the bank do?</strong></p>
     <div class="answer">
       <ul>
-        <li><strong>Listed borrower:</strong> SEBI (LODR, BRSR). It has done its part: it disclosed.</li>
-        <li><strong>Bank:</strong> RBI (prudential expectations on credit risk management, stress testing, governance). The failure is the bank's: the information was available and ignored.</li>
-        <li><strong>What the bank should do:</strong> measure its exposure to the flood cluster; feed the BRSR water and climate data into credit assessment; run a flood scenario on the cluster; set limits on the concentration; report the exposure to the board risk committee.</li>
+        <li><strong>Listed borrower:</strong> SEBI (LODR, BRSR); it disclosed.</li>
+        <li><strong>Bank:</strong> RBI (credit risk management, stress testing, governance); it ignored available data.</li>
+        <li><strong>Bank should:</strong> measure cluster exposure, use BRSR data in credit assessment, run a flood scenario, set concentration limits, report to the board risk committee.</li>
       </ul>
     </div>
-  </div>
-  <div class="box key">
-    <span class="box-label">Key takeaway</span>
-    <p>Regulation creates information and prudential expectations; institutions must embed them into decisions. Basel, RBI and SEBI serve different but complementary purposes.</p>
-  </div>
-  <div class="box exam">
-    <span class="box-label">Exam tip</span>
-    <p>Start every regulation answer by naming the entity and its regulator; then give the rule's purpose, one number (e.g. the 72.5% floor) and its limitation.</p>
   </div>
 
   <!-- ============ 5.4 ============ -->
   <h2 class="sec" id="s5-4"><span class="num">5.4</span>Behavioural Biases in Portfolio Decisions</h2>
-  <p>Your portfolio model is perfect. Then you open it, see a stock down 30%, and think "I'll sell when it gets back to what I paid". Congratulations: the weakest part of the model is now you.</p>
 
   <h3 id="s5-4a">Why behaviour is a portfolio risk</h3>
   <ul>
-    <li>Investors are not perfectly rational; cognitive shortcuts and emotions influence choices.</li>
-    <li>Biases affect <strong>security selection, position sizing, diversification and selling</strong> decisions.</li>
-    <li>They become more dangerous when markets are volatile or information is ambiguous.</li>
-    <li>Portfolio governance should design processes that reduce predictable behavioural errors.</li>
-    <li>Quantitative discipline helps, but models and dashboards can also reinforce bias.</li>
+    <li>Investors use shortcuts and emotions, not pure rationality.</li>
+    <li>Biases affect <strong>security selection, position sizing, diversification and selling</strong>.</li>
+    <li>Worse in volatile or ambiguous markets.</li>
+    <li>Governance should reduce predictable errors; models can also reinforce bias.</li>
   </ul>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>Behavioural risk is a portfolio risk because it changes actual decisions.</p>
-  </div>
 
   <h3 id="s5-4b">Six biases to recognise</h3>
   <div class="dg">
@@ -625,13 +565,9 @@
     <li>"I won't sell at a loss; I'll wait till it's back to my price." (Loss aversion plus anchoring.)</li>
     <li>"I trade daily because I can read the market." (Overconfidence.)</li>
   </ul>
-  <div class="box warn">
-    <span class="box-label">Common trap</span>
-    <p>Name the bias before designing a process to counter it. "Be more rational" is not a control.</p>
-  </div>
 
   <h3 id="s5-4c">Biases and the quantitative counter</h3>
-  <p>For each bias there is a process that makes the disciplined choice the default:</p>
+  <p>Controls for each bias:</p>
   <div class="tbl-scroll"><table>
     <thead><tr><th>Bias</th><th>Quantitative / process control</th></tr></thead>
     <tbody>
@@ -642,47 +578,34 @@
       <tr><td>Recency bias</td><td>Long-horizon evidence, regime analysis, base-rate comparisons</td></tr>
     </tbody>
   </table></div>
-  <p>A <strong>pre-mortem</strong>, in plain words: before buying, imagine it is a year later and the investment has failed, and write down why. Those reasons become your monitoring list.</p>
-  <p>Do not outsource judgement blindly: models may inherit the same biases from their designers. Good governance makes disciplined behaviour easier when emotions are strongest.</p>
+  <p><strong>Pre-mortem:</strong> before buying, imagine the investment has failed a year later and list why; that list becomes your monitoring list.</p>
+  <p>Models can inherit their designers' biases.</p>
 
   <h3 id="s5-4d">Mini case 4: FOMO and concentration</h3>
   <div class="box eg">
     <span class="box-label">You decide · the hot sector</span>
-    <p>A student investor sees a sector index rise <strong>35% in six months</strong>. Three friends report large gains; social media is overwhelmingly positive. The investor moves <strong>60% of savings into two stocks</strong> in the same sector. Within two months, the sector corrects <strong>20%</strong>.</p>
+    <p>Sector index up <strong>35% in six months</strong>; friends and social media bullish. Investor puts <strong>60% of savings into two stocks</strong> in the sector. Sector then corrects <strong>20%</strong>.</p>
     <p><strong>Identify the biases. What portfolio rules could have reduced the damage?</strong></p>
     <div class="answer">
-      <p><strong>Biases:</strong> herding/FOMO (friends and social media), recency (six months of gains extrapolated), overconfidence (two stocks, 60%), probably confirmation (only positive posts read).</p>
-      <p><strong>The numbers:</strong> if the two stocks fall with the sector, the investor loses</p>
+      <p><strong>Biases:</strong> herding/FOMO, recency, overconfidence, probably confirmation.</p>
+      <p><strong>Loss:</strong></p>
       <div class="m-d" data-tex="60\% \times 20\% = 12\% \text{ of total savings}"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.0833em;"></span><span class="mord">60%</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">20%</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.9444em;vertical-align:-0.1944em;"></span><span class="mord">12%</span><span class="mord text"><span class="mord"> of total savings</span></span></span></span></span></span><!--/m--></div>
       <dl class="m-where"><dt><span class="m" data-tex="60\%"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">60%</span></span></span></span><!--/m--></span></dt><dd>share of savings in the sector</dd><dt><span class="m" data-tex="20\%"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">20%</span></span></span></span><!--/m--></span></dt><dd>the sector fall</dd></dl>
-      <p>Someone who bought at the start of the rally would still be ahead: <span class="m" data-tex="1.35 \times 0.80 = 1.08"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1.35</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.80</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1.08</span></span></span></span><!--/m--></span>, an 8% gain. The FOMO investor bought after the rise and takes the full 20% fall on that money.</p>
-      <p><strong>Rules that help:</strong> with the 10% single-stock cap and 25% sector cap from <a href="#s5-2c">5.2</a>, sector exposure could be at most 25%, so the loss would have been <span class="m" data-tex="25\% \times 20\% = 5\%"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.0833em;"></span><span class="mord">25%</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">20%</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">5%</span></span></span></span><!--/m--></span> of savings instead of 12%. Add benchmark-aware entry rules and a written thesis with a pre-mortem.</p>
+      <p>Buying at the start of the rally: <span class="m" data-tex="1.35 \times 0.80 = 1.08"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1.35</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.80</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1.08</span></span></span></span><!--/m--></span>, still an 8% gain. The FOMO investor takes the full 20% fall.</p>
+      <p><strong>Rules:</strong> with the 25% sector cap (<a href="#s5-2c">5.2</a>) the loss is <span class="m" data-tex="25\% \times 20\% = 5\%"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.0833em;"></span><span class="mord">25%</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">20%</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">5%</span></span></span></span><!--/m--></span> of savings instead of 12%. Add entry rules and a pre-mortem.</p>
     </div>
-  </div>
-  <div class="box key">
-    <span class="box-label">Key takeaway</span>
-    <p>A popular investment idea is not automatically a suitable portfolio allocation.</p>
   </div>
 
   <h3 id="s5-4e">Critical thinking: is a rules-based strategy bias-free?</h3>
-  <p>A quantitative strategy rebalances whenever an asset falls 10% below its target weight. It performs well in a mean-reverting market but poorly during a persistent crash, because it keeps buying all the way down.</p>
+  <p>Rule: rebalance whenever an asset falls 10% below its target weight. Works in mean-reverting markets; fails in a persistent crash because it keeps buying all the way down.</p>
   <ul>
-    <li><strong>Rational, or does it encode an assumption?</strong> The rule encodes a belief that prices revert. That is a behavioural or structural assumption, and it can be as wrong as any human hunch.</li>
-    <li><strong>What evidence is needed before changing the rule?</strong> How it performs in different regimes (trending vs mean-reverting), out-of-sample results, and whether the reason for reversion still holds.</li>
-    <li><strong>Temporary drawdown or model failure?</strong> Agree in advance what would count as failure, and review against that, not against today's mood.</li>
+    <li><strong>Rational?</strong> No: it assumes prices revert, which can be as wrong as a human hunch.</li>
+    <li><strong>Evidence before changing it:</strong> performance across regimes, out-of-sample results, whether the reason for reversion still holds.</li>
+    <li><strong>Drawdown or failure?</strong> Agree in advance what counts as failure and review against that.</li>
   </ul>
-  <div class="box warn">
-    <span class="box-label">Common trap</span>
-    <p>Rules reduce impulsive action but can still be poorly designed.</p>
-  </div>
-  <div class="box exam">
-    <span class="box-label">Exam tip</span>
-    <p>For a bias case: name each bias with the evidence from the scenario, quantify the damage, then pair every bias with a specific control from the table.</p>
-  </div>
 
   <!-- ============ 5.5 ============ -->
   <h2 class="sec" id="s5-5"><span class="num">5.5</span>ESG Integration in Portfolio Risk Analysis</h2>
-  <p>A factory floods for three weeks. A carbon-heavy business faces a new carbon cost. A board waves through related-party deals. None of these shows up in last year's volatility. All of them hit your portfolio.</p>
 
   <h3 id="s5-5a">What ESG integration is (and is not)</h3>
   <p>ESG factors can affect <strong>expected cash flows, cost of capital, asset values and downside risk</strong>:</p>
@@ -693,15 +616,11 @@
     <div class="dg-box left"><b>Governance</b><ul><li>Board oversight</li><li>Audit quality</li><li>Related-party transactions</li><li>Conduct</li></ul></div>
   </div>
   </div>
-  <p>Focus on <strong>financially material</strong> risks, the ones that can change a company's numbers. ESG integration is not simply an ethical label or an exclusion list.</p>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>ESG integration asks how sustainability factors can change risk and return.</p>
-  </div>
-  <p><strong>Quick check:</strong> should ESG risk always lead to excluding a company? No. Integration can mean adjusting valuation, position size, engagement priorities or risk limits (step 5 of the workflow below). Exclusion is only one possible action.</p>
+  <p>Focus on <strong>financially material</strong> risks. ESG integration is not just an ethical label or exclusion list.</p>
+  <p><strong>Quick check:</strong> must ESG risk lead to exclusion? No; it can adjust valuation, position size, engagement or limits (step 5 below).</p>
 
   <h3 id="s5-5b">From ESG signal to financial channel</h3>
-  <p>The analytical task is to connect an ESG indicator to a financial transmission channel:</p>
+  <p>Link each ESG signal to a financial channel:</p>
   <figure class="dia">
     <figcaption>ESG risk-channel map: signal → financial channel</figcaption>
   <div class="dg">
@@ -715,38 +634,31 @@
   </div>
   </div>
   </figure>
-  <p>Note the last box: a shared supplier can make "different" holdings fall together, which is the correlation breakdown of <a href="unit2a.html#s2-4c">2.4</a> arriving through an ESG door.</p>
+  <p>A shared supplier can make different holdings fall together (correlation breakdown, <a href="unit2a.html#s2-4c">2.4</a>).</p>
 
   <h3 id="s5-5c">ESG data: quality, comparability and greenwashing</h3>
-  <p>Treat ESG data as risk data: challenge it, triangulate it and record uncertainty.</p>
+  <p>Treat ESG data as risk data:</p>
   <ul>
-    <li><strong>Check the basics:</strong> source, reporting boundary, period, methodology and assurance or assessment.</li>
-    <li><strong>Performance vs promises:</strong> separate actual performance from policies, targets and narrative claims. A target is not a measurement.</li>
-    <li><strong>Sector-relevant metrics:</strong> compare like with like; one universal score can hide material differences.</li>
-    <li><strong>Gaps and disagreement:</strong> watch for missing data, estimates, inconsistent scopes and rating disagreement.</li>
-    <li><strong>Look forward:</strong> use controversies and forward-looking exposure alongside historical KPI scores.</li>
-    <li><strong>Document:</strong> record how missing or conflicting data affect portfolio decisions.</li>
+    <li>Check source, boundary, period, methodology and assurance.</li>
+    <li>Separate actual performance from targets and claims.</li>
+    <li>Use sector-relevant metrics, not one universal score.</li>
+    <li>Watch for missing data, estimates, inconsistent scopes and rating disagreement.</li>
+    <li>Add controversies and forward-looking exposure.</li>
+    <li>Document how data gaps affect decisions.</li>
   </ul>
-  <div class="box def">
-    <span class="box-label">Greenwashing (in plain words)</span>
-    <p>Making a company look more sustainable than its actual performance supports, for example by leaning on policies, targets and narrative claims instead of measured results.</p>
-  </div>
+  <p><strong>Greenwashing:</strong> making a company look more sustainable than its measured performance supports.</p>
 
   <h3 id="s5-5d">Mini case 2: ESG score used as a risk shortcut</h3>
   <div class="box eg">
     <span class="box-label">You decide · high score, high risk?</span>
-    <p>A portfolio model assigns a low-risk label to a company because its ESG score is high. The score is based mainly on <strong>disclosure quality and policy statements</strong>. The company has high water stress, weak supplier oversight and concentrated operations. A flood disrupts production; the share price falls <strong>18%</strong>.</p>
+    <p>Model labels a company low-risk because of a high ESG score built mainly on <strong>disclosure quality and policy statements</strong>. The company has high water stress, weak supplier oversight and concentrated operations. A flood hits; shares fall <strong>18%</strong>.</p>
     <p><strong>What went wrong in the model and in governance?</strong></p>
     <div class="answer">
       <ul>
-        <li><strong>Model:</strong> proxy risk (<a href="#s5-1d">5.1</a>). The score measured how well the company <em>reports</em> on ESG, not its exposure. The physical-risk channels (water stress, flood, concentrated operations, supply chain) were never mapped to cash flows.</li>
-        <li><strong>Governance:</strong> nobody challenged what the score was made of; an external number was used without validation; performance was not separated from policy statements.</li>
+        <li><strong>Model:</strong> proxy risk (<a href="#s5-1d">5.1</a>). The score measured reporting, not exposure; physical-risk channels were never mapped to cash flows.</li>
+        <li><strong>Governance:</strong> the external score was used unchallenged and unvalidated.</li>
       </ul>
     </div>
-  </div>
-  <div class="box warn">
-    <span class="box-label">Common trap</span>
-    <p>Do not confuse a high ESG score with low financial risk.</p>
   </div>
 
   <h3 id="s5-5e">ESG integration: a practical six-step workflow</h3>
@@ -768,35 +680,22 @@
     </div>
   </div>
   </figure>
-  <div class="box key">
-    <span class="box-label">Key takeaway</span>
-    <p>ESG integration should change an analytical decision, not merely add a score to a report.</p>
-  </div>
 
   <h3 id="s5-5f">Mini case 5: carbon transition and portfolio choice</h3>
   <div class="box eg">
     <span class="box-label">You decide · which has lower risk over 5 years?</span>
-    <p><strong>Company A:</strong> high current ROE, carbon-intensive operations, weak transition capex plan. <strong>Company B:</strong> lower current ROE, credible transition capex, diversified energy mix. Both trade at similar valuation multiples. A new carbon cost and technology shift may change future margins.</p>
+    <p><strong>A:</strong> high ROE, carbon-intensive, weak transition capex. <strong>B:</strong> lower ROE, credible transition capex, diversified energy mix. Same valuation multiples; a carbon cost is coming.</p>
     <div class="answer">
-      <p><strong>On the transition channel, B.</strong> A carbon cost hits A's margins directly, and its weak capex plan means it is not preparing; part of A's high ROE depends on today's rules lasting. Yet the market prices both the same, so A's extra risk is not being paid for.</p>
-      <p><strong>But not on every channel.</strong> B carries execution risk on its capex plan and has lower current profitability. So B has lower <em>transition</em> risk, not necessarily lower risk overall. A sound answer maps each risk channel for both firms, then adjusts position size or required valuation and monitors B's execution.</p>
+      <p><strong>On the transition channel, B.</strong> A carbon cost hits A's margins and A is not preparing, yet the market prices both the same.</p>
+      <p><strong>But not on every channel:</strong> B has execution risk and lower profitability. Map each channel for both, then adjust size or valuation.</p>
     </div>
-  </div>
-  <div class="box warn">
-    <span class="box-label">Common trap</span>
-    <p>A lower-carbon profile may reduce one risk channel, not every investment risk.</p>
-  </div>
-  <div class="box exam">
-    <span class="box-label">Exam tip</span>
-    <p>Never stop at "good ESG score". Name the factor, the financial channel, the time horizon and the portfolio decision it changes.</p>
   </div>
 
   <!-- ============ 5.6 ============ -->
   <h2 class="sec" id="s5-6"><span class="num">5.6</span>Capstone: Quantitative Risk and Portfolio Simulation</h2>
-  <p>You are handed ₹10 lakh, a moderate-risk investor and a spreadsheet. Your job is not to find the portfolio with the highest return. It is to build one you can <em>defend</em> in front of a sceptical committee: every number checked, every assumption stated, every limitation admitted.</p>
 
   <h3 id="s5-6a">The brief and the mandate</h3>
-  <p><strong>Objective:</strong> construct, test and defend a diversified portfolio using historical return data. <strong>Outputs:</strong> return, volatility, correlation, diversification, VaR, stress loss and an ESG overlay. <strong>Tools:</strong> Excel, Python or R; spreadsheet formulas are sufficient for the core metrics.</p>
+  <p><strong>Objective:</strong> build, test and defend a diversified portfolio from historical returns. <strong>Outputs:</strong> return, volatility, correlation, diversification, VaR, stress loss, ESG overlay. <strong>Tools:</strong> Excel, Python or R.</p>
   <div class="tbl-scroll"><table>
     <thead><tr><th>Mandate item</th><th>Specification</th></tr></thead>
     <tbody>
@@ -808,10 +707,6 @@
       <tr><td>Benchmark</td><td>Nifty50_Proxy; risk-free rate 6% a year (illustrative)</td></tr>
     </tbody>
   </table></div>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>A portfolio is built to meet a mandate, not to maximise one statistic in isolation. The capstone evaluates method, interpretation and governance, not just the highest return.</p>
-  </div>
   <figure class="dia">
     <figcaption>Capstone workflow</figcaption>
   <div class="dg">
@@ -832,12 +727,12 @@
   </figure>
 
   <h3 id="s5-6b">Step 1: data</h3>
-  <p>The dataset is synthetic, for teaching: it is not actual investable index data, and your report must label it clearly as synthetic. Each row is one month; each column is the monthly return of one proxy. If you start from prices instead, a monthly return is:</p>
+  <p>The dataset is synthetic; label it so in your report. Each row is a month, each column a proxy's monthly return. From prices:</p>
   <p class="m-words">Monthly return = this month's closing price ÷ last month's closing price − 1</p>
   <div class="m-d" data-tex="r_t = \dfrac{P_t}{P_{t-1}} - 1"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2547em;vertical-align:-0.8943em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">t</span><span class="mbin mtight">−</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8943em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></span><!--/m--></div>
   <dl class="m-where"><dt><span class="m" data-tex="P_t"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>price at the end of month <span class="m" data-tex="t"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span><!--/m--></span></dd><dt><span class="m" data-tex="P_{t-1}"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8917em;vertical-align:-0.2083em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">t</span><span class="mbin mtight">−</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>price at the end of the previous month</dd></dl>
   <p>25 month-end prices give 24 returns.</p>
-  <p><strong>Data audit</strong> (worth 10% of the marks): record the source, timestamp, adjustment method and how missing data were treated.</p>
+  <p><strong>Data audit (10% of marks):</strong> source, timestamp, adjustment method, missing-data treatment.</p>
 
   <h3 id="s5-6c">Step 2: build the portfolio and check constraints</h3>
   <p>The sample portfolio:</p>
@@ -853,8 +748,8 @@
   <p class="m-words">Portfolio return this month = sum over all six assets of (weight × asset return)</p>
   <div class="m-d" data-tex="R_{p,t} = \sum_{i=1}^{6} w_i \times r_{i,t}"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">p</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">t</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:3.0788em;vertical-align:-1.2777em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.8011em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0269em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">t</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></span><!--/m--></div>
   <dl class="m-where"><dt><span class="m" data-tex="R_{p,t}"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">p</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">t</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>portfolio return in month <span class="m" data-tex="t"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span><!--/m--></span></dd><dt><span class="m" data-tex="w_i"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0269em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>weight of asset <span class="m" data-tex="i"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span><!--/m--></span></dd><dt><span class="m" data-tex="r_{i,t}"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">t</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>return of asset <span class="m" data-tex="i"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span><!--/m--></span> in month <span class="m" data-tex="t"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span><!--/m--></span></dd></dl>
-  <p>Using fixed weights every month assumes the portfolio is rebalanced back to target; state that assumption.</p>
-  <p><strong>Correlation</strong> measures co-movement. Diversification depends on covariance, not on how many assets you hold: six assets that all move together diversify little. Build the 6 × 6 correlation matrix (Excel <code>CORREL</code>); covariance, correlation and portfolio variance are built in <a href="unit1.html#s1-6c">1.6</a>.</p>
+  <p>Fixed weights assume monthly rebalancing; state it.</p>
+  <p>Diversification depends on correlation, not the number of assets. Build the 6 × 6 correlation matrix (Excel <code>CORREL</code>); theory in <a href="unit1.html#s1-6c">1.6</a>.</p>
 
   <h3 id="s5-6d">Warm-up: two quick checks before the full run</h3>
   <div class="box eg">
@@ -877,21 +772,21 @@ c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
 M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.0839em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">13.56%</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:3.6437em;"><span></span></span></span></span></span></span></span></span></span></span></span><!--/m--></div>
     <dl class="m-where"><dt><span class="m" data-tex="w"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0269em;">w</span></span></span></span><!--/m--></span></dt><dd>weights</dd><dt><span class="m" data-tex="\sigma"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span></span></span></span><!--/m--></span></dt><dd>annual volatilities</dd><dt><span class="m" data-tex="\rho_{AB}"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">ρ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">A</span><span class="mord mathnormal mtight" style="margin-right:0.0502em;">B</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>correlation between A and B</dd></dl>
     <p>Volatility rounded to two decimals.</p>
-    <p><strong>What it means:</strong> the weighted-average volatility is 0.6(20%) + 0.4(10%) = 16%, but the portfolio's is only 13.56%. Because the correlation is below 1, diversification removes 2.44 percentage points of risk. Check yourself: with ρ = 1 the answer would be exactly 16%.</p>
+    <p><strong>What it means:</strong> weighted-average volatility is 16%, so diversification removes 2.44 percentage points (with ρ = 1 it would be 16%).</p>
   </div>
   <div class="box eg">
     <span class="box-label">Worked example · VaR vs stress loss</span>
     <p>Portfolio = ₹10,00,000. Assume 1-day 95% VaR = 2.2% of portfolio value.</p>
     <div class="m-d" data-tex="\mathrm{VaR}_{95\%} = 2.2\% \times \text{₹}10{,}00{,}000 = \text{₹}22{,}000"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9024em;vertical-align:-0.2191em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">VaR</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">95%</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2191em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.0833em;"></span><span class="mord">2.2%</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">₹</span></span><span class="mord">10</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">00</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">₹</span></span><span class="mord">22</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span></span></span></span></span><!--/m--></div>
     <dl class="m-where"><dt><span class="m" data-tex="2.2\%"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">2.2%</span></span></span></span><!--/m--></span></dt><dd>VaR as a share of portfolio value for a 1-day horizon at 95% confidence</dd></dl>
-    <p><strong>Interpretation:</strong> under model assumptions, losses are expected to exceed ₹22,000 on roughly 5% of days.</p>
+    <p><strong>Interpretation:</strong> losses exceed ₹22,000 on about 5% of days.</p>
     <p>Stress scenario: portfolio return = −8%, so loss = 8% × ₹10,00,000 = <strong>₹80,000</strong>, about 3.6 times the VaR.</p>
-    <p><strong>What it means:</strong> VaR is not the maximum possible loss; stress loss may be much larger. Use VaR with expected shortfall, stress tests and liquidity analysis (<a href="unit2a.html#s2-2">2.2</a>, <a href="unit2a.html#s2-5">2.5</a>).</p>
+    <p><strong>What it means:</strong> VaR is not the maximum loss (<a href="unit2a.html#s2-2">2.2</a>, <a href="unit2a.html#s2-5">2.5</a>).</p>
   </div>
-  <p>Always independently verify calculations: a slide or a model can contain an error. Independent recalculation is part of the checklist in <a href="#s5-6h">step 6</a>.</p>
+  <p>Always recalculate independently (<a href="#s5-6h">step 6</a>).</p>
 
   <h3 id="s5-6e">Step 3: core measures, worked on a 24-month series</h3>
-  <p>To practise, here is a made-up 24-month return series for the sample portfolio (already combined with the weights). Run the same steps on the real CSV.</p>
+  <p>Made-up 24-month series for the sample portfolio (weights already applied). Repeat on the real CSV.</p>
   <div class="tbl-scroll"><table>
     <thead><tr><th>Month</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead>
     <tbody>
@@ -938,24 +833,24 @@ s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
 c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
 M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.0839em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">s</span></span></span><span style="top:-0.502em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">3.4641</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2.5016%</span></span></span><span style="top:0.998em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">8.67%</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:4.358em;"><span></span></span></span></span></span></span></span></span></span></span></span><!--/m--></div>
   <dl class="m-where"><dt><span class="m" data-tex="R_{\text{ann}}"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">ann</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>annualised arithmetic return</dd><dt><span class="m" data-tex="\sigma_{\text{ann}}"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">ann</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>annualised volatility</dd></dl>
-  <p>Volatility scales with the square root of time because variance adds up month by month.</p>
+  <p>Volatility scales with √time because variance adds month by month.</p>
 
   <p><strong>(c) Sharpe ratio</strong> (built in <a href="unit1.html#s1-7b">1.7</a>):</p>
   <p class="m-words">Sharpe = (annual return − risk-free rate) ÷ annual volatility</p>
   <div class="m-d" data-tex="\begin{aligned} \text{Sharpe} &amp;= \dfrac{R_{\text{ann}} - R_f}{\sigma_{\text{ann}}} \\ &amp;= \dfrac{10.55\% - 6\%}{8.67\%} \\ &amp;= 0.53 \end{aligned}"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:6.1649em;vertical-align:-2.8324em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:3.3324em;"><span style="top:-5.3991em;"><span class="pstrut" style="height:3.427em;"></span><span class="mord"><span class="mord text"><span class="mord">Sharpe</span></span></span></span><span style="top:-2.8361em;"><span class="pstrut" style="height:3.427em;"></span><span class="mord"></span></span><span style="top:-0.9546em;"><span class="pstrut" style="height:3.427em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:2.8324em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:3.3324em;"><span style="top:-5.3991em;"><span class="pstrut" style="height:3.427em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">ann</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">ann</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1076em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-2.8361em;"><span class="pstrut" style="height:3.427em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">8.67%</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">10.55%</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">6%</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7416em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-0.9546em;"><span class="pstrut" style="height:3.427em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0.53</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:2.8324em;"><span></span></span></span></span></span></span></span></span></span></span></span><!--/m--></div>
   <dl class="m-where"><dt><span class="m" data-tex="R_f"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1076em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>6% risk-free rate a year</dd></dl>
   <p>Computed with unrounded volatility and rounded to two decimals.</p>
-  <p>Compute the same numbers for the 100% broad-equity benchmark and compare: did diversification buy a better Sharpe ratio, or just a lower return?</p>
+  <p>Repeat for the 100% broad-equity benchmark: better Sharpe, or just lower return?</p>
 
   <p><strong>(d) Historical 95% VaR (monthly).</strong> State your sign convention: here VaR is a positive rupee loss. Sort the 24 returns from worst to best:</p>
   <p style="text-align:center"><strong>−4.4, −3.9</strong>, −2.8, −2.6, −1.5, −1.4, −0.8, −0.4, −0.2, 1.5, 1.6, 1.8, 1.9, 2.1, 2.6, 2.6, 2.8, 2.9, 2.9, 3.0, 3.1, 3.3, 3.4, 3.6 (%)</p>
   <p class="m-words">Rank k = (1 − confidence level) × number of months, rounded up; VaR = k-th worst return (as a loss) × portfolio value</p>
   <div class="m-d" data-tex="\begin{aligned} k &amp;= \lceil (1 - 0.95) \times 24 \rceil \\ &amp;= \lceil 1.2 \rceil = 2 \\[4pt] \mathrm{VaR}_{95\%} &amp;= -r_{(2)} \times V \\ &amp;= 3.9\% \times \text{₹}10{,}00{,}000 \\ &amp;= \text{₹}39{,}000 \end{aligned}"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:7.6em;vertical-align:-3.55em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:4.05em;"><span style="top:-6.21em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span><span style="top:-4.71em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:-2.81em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord"><span class="mord mathrm">VaR</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">95%</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2191em;"><span></span></span></span></span></span></span></span></span><span style="top:-1.31em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:0.19em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:3.55em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:4.05em;"><span style="top:-6.21em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mopen">⌈(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">0.95</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">24</span><span class="mclose">⌉</span></span></span><span style="top:-4.71em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mopen">⌈</span><span class="mord">1.2</span><span class="mclose">⌉</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">2</span></span></span><span style="top:-2.81em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">−</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mopen mtight">(</span><span class="mord mtight">2</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span></span><span style="top:-1.31em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">3.9%</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">₹</span></span><span class="mord">10</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">00</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span></span></span><span style="top:0.19em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">₹</span></span><span class="mord">39</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:3.55em;"><span></span></span></span></span></span></span></span></span></span></span></span><!--/m--></div>
   <dl class="m-where"><dt><span class="m" data-tex="k"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span><!--/m--></span></dt><dd>nearest rank for the 5th percentile</dd><dt><span class="m" data-tex="r_{(2)}"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7858em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mopen mtight">(</span><span class="mord mtight">2</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span></span></span></span><!--/m--></span></dt><dd>2nd worst return</dd><dt><span class="m" data-tex="V"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span></span></span><!--/m--></span></dt><dd>portfolio value (method in <a href="unit2a.html#s2-3f">2.3</a>)</dd></dl>
-  <p><strong>What it means:</strong> in about 1 month in 20, expect to lose more than ₹39,000. Pair it with expected shortfall: the average of the two tail months is (4.4% + 3.9%) ÷ 2 = 4.15%, or ₹41,500.</p>
+  <p><strong>What it means:</strong> 1 month in 20, expect to lose more than ₹39,000; expected shortfall = (4.4% + 3.9%) ÷ 2 = 4.15%, or ₹41,500.</p>
 
   <h3 id="s5-6f">Step 4: stress testing and scenario design</h3>
-  <p>Historical volatility only knows the months you happened to sample. Stress testing asks: what happens if a plausible but severe event occurs? (Method: <a href="unit2a.html#s2-5b">2.5</a>.)</p>
+  <p>Stress testing asks what a plausible but severe event would do (method: <a href="unit2a.html#s2-5b">2.5</a>).</p>
   <div class="tbl-scroll"><table>
     <thead><tr><th>Asset</th><th>Weight</th><th>A · Equity shock</th><th>B · Rate / funding shock</th><th>C · Climate / transition shock</th></tr></thead>
     <tbody>
@@ -983,22 +878,22 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       <tr><td>C · Climate shock (renewables −15%, other proxies unchanged)</td><td>−2.25%</td><td>22,500</td><td>0% · ₹0</td></tr>
     </tbody>
   </table></div>
-  <p><strong>Note on scenario C:</strong> the scenario says energy-intensive proxy exposure is "assumed to fall where relevant". None of the six proxies is purely energy-intensive, so the row above shocks only renewables. If you judge that part of the broad-equity proxy is energy-intensive, add your own shock and justify it.</p>
+  <p><strong>Note on scenario C:</strong> no proxy is purely energy-intensive, so only renewables are shocked. Add a broad-equity shock if you can justify it.</p>
   <p><strong>Reading the results:</strong></p>
   <ul>
-    <li>Scenario A's loss (₹1,33,500) is more than three times the historical monthly VaR (₹39,000). This is why scenario analysis can reveal risks not visible in historical volatility.</li>
-    <li>The portfolio loses less than the benchmark in A and B, thanks to gold and pharma, but 85% is still equity and thematic exposure.</li>
-    <li>In scenario C the portfolio does <em>worse</em> than the benchmark, because of its 15% renewables weight.</li>
+    <li>Scenario A's loss (₹1,33,500) is over three times the monthly VaR (₹39,000).</li>
+    <li>Smaller loss than the benchmark in A and B (gold, pharma), but 85% is still equity.</li>
+    <li>Worse than the benchmark in C because of the 15% renewables weight.</li>
   </ul>
-  <p><strong>Quick check:</strong> can diversification fail when it is needed most? Yes: in a crash, correlations tend to rise (<a href="unit2a.html#s2-4c">2.4</a>). In scenario A five of the six assets fall together; only gold helps.</p>
+  <p><strong>Quick check:</strong> can diversification fail in a crash? Yes, correlations rise (<a href="unit2a.html#s2-4c">2.4</a>); in A five of six assets fall, only gold helps.</p>
 
   <h3 id="s5-6g">Step 5: ESG overlay</h3>
   <p>Run the six-step workflow of <a href="#s5-5e">5.5</a> on the six proxies:</p>
   <ol>
-    <li><strong>Identify and map:</strong> for each proxy, name its material ESG factors and the financial channel each one works through (<a href="#s5-5b">5.5</a>).</li>
-    <li><strong>Quantify where feasible:</strong> scenario C is the climate / transition part of the overlay; add any other scenario loss you can justify.</li>
-    <li><strong>Act:</strong> show how the overlay changed a decision (a weight, a limit or a scenario). If it changed nothing, say why.</li>
-    <li><strong>Be honest about the data:</strong> distinguish measured performance, targets, estimates and missing indicators.</li>
+    <li><strong>Identify and map:</strong> material ESG factors and their financial channel for each proxy (<a href="#s5-5b">5.5</a>).</li>
+    <li><strong>Quantify:</strong> scenario C, plus any other justified scenario loss.</li>
+    <li><strong>Act:</strong> show the weight, limit or scenario it changed, or say why nothing changed.</li>
+    <li><strong>Data honesty:</strong> separate measured performance, targets, estimates and gaps.</li>
   </ol>
 
   <h3 id="s5-6h">Step 6: ethical and governance checklist</h3>
@@ -1013,12 +908,8 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       <tr><td>ESG integrity</td><td>Distinguish measured performance, targets, estimates and missing indicators</td></tr>
     </tbody>
   </table></div>
-  <p>Limitations to discuss: concentration, liquidity proxy limitations, sample length (only 24 months) and estimation error.</p>
-  <p><strong>Quick check:</strong> is historical VaR sufficient for a long-term investor? No. It reflects one short horizon in one sample window and says nothing about how large losses get beyond the threshold. Add expected shortfall, stress tests and liquidity analysis, and judge against the mandate's 3 to 5 year horizon.</p>
-  <div class="box key">
-    <span class="box-label">Key idea</span>
-    <p>A defensible portfolio includes a defensible process.</p>
-  </div>
+  <p>Limitations: concentration, liquidity proxies, only 24 months, estimation error.</p>
+  <p><strong>Quick check:</strong> is historical VaR enough for a long-term investor? No: it covers one short window and ignores tail size; add expected shortfall, stress tests and liquidity analysis.</p>
 
   <h3 id="s5-6i">Deliverables and evaluation rubric</h3>
   <div class="tbl-scroll"><table>
@@ -1033,20 +924,12 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       <tr><td></td><td><strong>Total</strong></td><td><strong>100%</strong></td></tr>
     </tbody>
   </table></div>
-  <p>Notice that pure calculation is only 25%. Students must explain what the numbers mean, where they may fail and what action follows, and evaluate the allocation against its benchmark and its stated risk budget.</p>
-  <div class="box key">
-    <span class="box-label">Unit 5 in one breath</span>
-    <p>Quantitative models need ethical design, transparent assumptions and independent validation. Risk culture determines whether limits, escalation and challenge work in practice. Basel, RBI and SEBI serve different but complementary purposes. Biases can be managed through process design. ESG matters when it transmits into financial risks, cash flows or valuation. A credible simulation combines metrics, scenarios, governance and honest limitations. Measure risk rigorously, challenge assumptions, govern decisions responsibly.</p>
-  </div>
-  <div class="box exam">
-    <span class="box-label">Exam tip</span>
-    <p>For a capstone-style question: check the mandate, show each formula with units, compute VaR and a stress loss, then add two limitations and one governance point.</p>
-  </div>
+  <p>Calculation is only 25%: explain meaning, failure points and actions, and compare with the benchmark and risk budget.</p>
 
   <!-- ============ Not covered ============ -->
   <h2 class="sec" id="s5-np"><span class="num">+</span>Not covered in the PPTs</h2>
-  <p><strong>SEBI's investor-facing risk tools.</strong> The course plan lists SEBI as a regulatory framework for portfolios, and SEBI has a few tools aimed directly at investors. Mutual fund schemes carry a riskometer that labels their risk level, schemes are grouped into defined categories so that a fund's label matches what it holds, and in derivatives markets exchanges collect margins and apply position limits to cap how much risk any one trader can build up. Know these as ideas; the decks do not go into detail.</p>
-  <p><strong>Using real data for the capstone.</strong> The course plan says "using real data", while the worked example uses a made-up dataset. For a real version, download month-end prices for Indian indices or stocks from a public source such as the NSE website, use adjusted prices so dividends and splits do not look like crashes, and convert them to monthly returns before running the steps in <a href="#s5-6">5.6</a>.</p>
+  <p><strong>SEBI's investor-facing risk tools.</strong> Mutual fund riskometer (labels scheme risk), scheme categorisation (label matches holdings), and exchange margins and position limits in derivatives. Know them as ideas only.</p>
+  <p><strong>Using real data for the capstone.</strong> Download month-end prices from a public source such as NSE, using adjusted prices so dividends and splits do not look like crashes. Convert to monthly returns, then follow <a href="#s5-6">5.6</a>.</p>
 
   <div class="pager">
     <a href="unit4.html">
