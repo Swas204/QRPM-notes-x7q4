@@ -1083,3 +1083,13 @@ li > .cue, td > .cue, th > .cue, .dg-box > .cue, .dg-cell > .cue { margin: .4rem
 dl.m-where { display: grid; grid-template-columns: max-content 1fr; gap: .25rem .9rem; margin: .2rem 0 1.1rem; font-size: 13.5px; color: var(--ink-soft); }
 dl.m-where dt { font-weight: 600; color: var(--ink); }
 dl.m-where dd { margin: 0; }
+
+/* ---------- formula sheet at the end of each unit ---------- */
+.fs-jump { margin: .8rem 0 0; font-weight: 600; }
+.fs-jump a { color: var(--accent); text-decoration: none; border-bottom: 1px dashed var(--accent); }
+.fs-intro { color: var(--ink-2, inherit); }
+h3.fs-h { margin-top: 1.6rem; }
+table.fs td { vertical-align: middle; }
+table.fs td.fs-m { font-weight: 600; min-width: 9rem; }
+table.fs td.fs-f { white-space: nowrap; padding-top: .7rem; padding-bottom: .7rem; }
+table.fs td.fs-f .katex { font-size: 1.08em; }
