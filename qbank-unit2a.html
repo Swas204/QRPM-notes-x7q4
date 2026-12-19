@@ -134,13 +134,14 @@
   <p class="q-meta">L4 · 2.1 What VaR is not, 2.2 ES</p>
   <div class="q-text"><p>At a board meeting of Narmada Bank (hypothetical), the treasury head says: "Our trading book has a 99% one-day VaR of ₹8 crore, so the most we can lose tomorrow is ₹8 crore. Over a 250-day year we should never see a loss above ₹8 crore." <strong>Correct both statements, saying how many days a year the board should expect a loss above ₹8 crore, and explain what extra measure it should ask for.</strong></p></div>
   <div class="answer">
-    <p>Both statements read VaR as a cap. It is a threshold (what VaR is not: <a href="unit2a.html#s2-1d">2.1</a>).</p>
     <ul>
-      <li><strong>Correct reading:</strong> under the model, losses are expected to exceed ₹8 crore on about 1% of trading days, and when they do the loss can be far larger.</li>
-      <li><strong>Expected breaches:</strong> <span class="m" data-tex="250 \times (1 - 0.99) = 2.5"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">250</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0.99</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2.5</span></span></span></span><!--/m--></span>, so 2 or 3 days a year above ₹8 crore is normal for an accurate model.</li>
-      <li><strong>Model limit:</strong> the figure assumes normal market conditions; in 2008 or March 2020 markets were far from normal.</li>
-      <li><strong>Ask for:</strong> Expected Shortfall, the average loss on the breach days (<a href="unit2a.html#s2-2">2.2</a>), plus a stress test of a severe scenario compared with capital (<a href="unit2a.html#s2-5">2.5</a>).</li>
+      <li>Statement 1 is wrong: VaR is not the maximum possible loss or a guaranteed limit.</li>
+      <li>Statement 2 is wrong: losses are expected to exceed ₹8 crore on about 1% of days.</li>
+      <li>Breach days: <span class="m" data-tex="250 \times (1 - 0.99) = 2.5"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">250</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0.99</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2.5</span></span></span></span><!--/m--></span>, so 2 or 3 days a year.</li>
+      <li>VaR holds only under normal market conditions.</li>
+      <li>Ask for Expected Shortfall (average loss on breach days) and a stress test.</li>
     </ul>
+    <p>See <a href="unit2a.html#s2-1d">2.1</a>, <a href="unit2a.html#s2-2">2.2</a>, <a href="unit2a.html#s2-5">2.5</a>.</p>
     <div class="box exam"><span class="box-label">Marking scheme</span><p>Both statements corrected with the threshold reading: 1.5 marks. 2.5 expected breach days with working: 1.5 marks. Normal-conditions / model limit: 0.5 mark. ES and stress test recommended with reason: 1.5 marks.</p></div>
   </div>
 
@@ -158,11 +159,12 @@
   <div class="q-text"><p>The risk team of Sabarmati Finance (hypothetical NBFC) poses three questions: (i) "What happens to our bond book if the RBI raises the repo rate by 1 percentage point?" (ii) "What if inflation spikes, rates rise 2 points and our borrowers' sales drop 20% at the same time?" (iii) "What set of events would push our capital below the regulatory minimum?" <strong>Classify each as a stress-testing approach and explain the difference.</strong></p></div>
   <div class="answer">
     <ul>
-      <li><strong>(i) Sensitivity analysis:</strong> changes one risk factor at a time (the repo rate) and measures the effect (<a href="unit2a.html#s2-5e">2.5</a>).</li>
-      <li><strong>(ii) Scenario stress testing:</strong> changes several related factors together in one coherent story (inflation, rates, borrower sales).</li>
-      <li><strong>(iii) Reverse stress testing:</strong> starts from the disastrous outcome (capital below minimum) and works backwards to the events that could cause it, such as large borrower defaults plus a funding run.</li>
-      <li><strong>Difference:</strong> (i) and (ii) go from cause to loss; (iii) goes from loss to cause. (i) is simple but misses interactions; (ii) captures interactions; (iii) finds blind spots no one thought to test.</li>
+      <li><strong>(i) Sensitivity analysis:</strong> one factor (repo rate) moved alone.</li>
+      <li><strong>(ii) Scenario stress testing:</strong> several related factors moved together.</li>
+      <li><strong>(iii) Reverse stress testing:</strong> starts from the bad outcome, finds its causes.</li>
+      <li><strong>Difference:</strong> (i) and (ii) run cause to loss; (iii) runs loss to cause.</li>
     </ul>
+    <p>See <a href="unit2a.html#s2-5e">2.5</a>.</p>
     <div class="box exam"><span class="box-label">Marking scheme</span><p>Each correct classification with reason: 1.25 marks (3.75). Comparison of direction and use: 1.25 marks.</p></div>
   </div>
 
@@ -171,10 +173,12 @@
   <div class="q-text"><p>Kaushik Bank (hypothetical) has an equity desk with a stand-alone 95% VaR of ₹12 lakh and a bond desk with ₹8 lakh. The CFO reports the bank's VaR as ₹20 lakh. <strong>Explain why the bank's true VaR is likely to be lower than ₹20 lakh, and why that saving cannot be relied on in a crisis.</strong></p></div>
   <div class="answer">
     <ul>
-      <li><strong>Risk aggregation:</strong> combining desk risks into one bank-wide number. Adding ₹12 lakh and ₹8 lakh assumes both desks hit their bad day at the same time, that is, a correlation of +1 (<a href="unit2a.html#s2-4c">brief on correlations</a>).</li>
-      <li><strong>Diversification benefit:</strong> equity and bond P&amp;L do not always move together, so with a correlation below +1 the combined VaR is less than ₹20 lakh. The gap between the simple sum and the combined VaR is the diversification benefit; the lower the correlation, the bigger it is.</li>
-      <li><strong>Crisis caveat:</strong> in a crash correlations tend to jump towards +1 (2008, March 2020), so the benefit shrinks exactly when it is needed. The ₹20 lakh sum is a reasonable worst case, and stress tests should check the bank without the benefit.</li>
+      <li>₹12 lakh + ₹8 lakh = ₹20 lakh assumes a correlation of +1 between the desks.</li>
+      <li>Equity and bond desks are less than perfectly correlated, so combined VaR is below ₹20 lakh.</li>
+      <li>The gap is the diversification benefit; lower correlation, bigger benefit.</li>
+      <li>In a crash correlations move towards +1, so the saving shrinks; treat ₹20 lakh as the worst case.</li>
     </ul>
+    <p>See the <a href="unit2a.html#s2-4c">brief on correlations</a>.</p>
     <div class="box exam"><span class="box-label">Marking scheme</span><p>Meaning of aggregation and the +1 assumption behind the sum: 1.5 marks. Diversification benefit and the role of correlation: 2 marks. Crisis caveat with a reason: 1.5 marks.</p></div>
   </div>
 
@@ -288,17 +292,23 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
   <p class="q-meta">L6 · 2.5 Stress-testing process, reverse stress test</p>
   <div class="q-text"><p>Vindhya Bank (hypothetical mid-sized private bank) has large loans to real-estate developers, a G-sec portfolio worth 25% of assets, and heavy reliance on bulk deposits from a few corporates. The new CRO asks you to <strong>design its stress-testing programme using the six-step process, and outline a reverse stress test for the bank.</strong></p></div>
   <div class="answer">
-    <p><strong>Six steps</strong> (<a href="unit2a.html#s2-5f">2.5</a>) applied to Vindhya:</p>
+    <p><strong>Six steps applied to Vindhya:</strong></p>
     <ol>
-      <li><strong>Identify the risk:</strong> the real-estate loan book, the G-sec portfolio and the bulk-deposit funding.</li>
-      <li><strong>Select risk factors:</strong> interest rates (G-sec prices), property prices and developer defaults (credit), deposit outflows (liquidity), equity markets.</li>
-      <li><strong>Develop scenarios:</strong> historical (a 2008-style crisis); hypothetical (RBI repo +2 points; property prices −25%; top five depositors withdraw).</li>
-      <li><strong>Estimate the impact:</strong> mark-to-market loss on G-secs, extra provisions on developer loans, cash outflow from deposits.</li>
-      <li><strong>Evaluate resilience:</strong> compare losses with capital above the regulatory minimum and with liquid assets (liquidity metrics are in <a href="unit2b.html">Unit 2B</a>).</li>
-      <li><strong>Develop measures:</strong> cap real-estate exposure, shorten G-sec duration or hedge with rate futures, diversify deposits towards retail, raise capital.</li>
+      <li><strong>Identify the risk:</strong> real-estate loans, G-sec book, bulk deposits.</li>
+      <li><strong>Select risk factors:</strong> interest rates, property prices and defaults, deposit outflows.</li>
+      <li><strong>Develop scenarios:</strong> historical (2008-style); hypothetical (repo +2 points, property −25%, top depositors leave).</li>
+      <li><strong>Estimate the impact:</strong> G-sec loss, extra loan provisions, deposit outflow.</li>
+      <li><strong>Evaluate resilience:</strong> losses against capital and liquid assets.</li>
+      <li><strong>Develop measures:</strong> cap real-estate exposure, hedge rates, diversify deposits, raise capital.</li>
     </ol>
-    <p><strong>Reverse stress test:</strong> start from "Vindhya fails" and work backwards. Plausible chains: (1) several developers default together while property prices fall (borrower defaults); (2) a rate rise cuts G-sec values (asset devaluation) and news of the loss triggers bulk depositors to leave (liquidity run); (3) the bank cannot refinance its short-term liabilities (solvency crisis). Management then judges how plausible each chain is and sets limits so that none is within reach.</p>
-    <p><strong>Why both:</strong> forward tests measure known shocks; the reverse test finds combinations nobody thought of, which is where banks actually fail.</p>
+    <p><strong>Reverse stress test</strong> (start from "Vindhya fails"):</p>
+    <ul>
+      <li>Developers default together (borrower defaults).</li>
+      <li>Rate rise cuts G-sec values (asset devaluation), bulk depositors leave (liquidity run).</li>
+      <li>Bank cannot refinance short-term liabilities (solvency crisis).</li>
+      <li>Why both: forward tests size known shocks; reverse finds compound failure points.</li>
+    </ul>
+    <p>See <a href="unit2a.html#s2-5f">2.5</a>.</p>
     <div class="box exam"><span class="box-label">Marking scheme</span><p>Six steps applied to the bank: 6 marks (1 each). Reverse stress test with at least two causal chains: 3 marks. Why reverse testing matters: 1 mark.</p></div>
   </div>
 
