@@ -42,11 +42,9 @@
   <div class="side-group">
     <h4>On this page</h4>
     <ul class="side-toc">
-      <li><a href="#s1-1">1.1 Why QRPM?</a></li>
-      <li class="sub"><a href="#s1-1a">The ₹10 crore question</a></li>
-      <li class="sub"><a href="#s1-1b">IAPM vs QRPM</a></li>
+      <li><a href="#s1-1">1.1 What is risk?</a></li>
+      <li class="sub"><a href="#s1-1d">Defining financial risk</a></li>
       <li class="sub"><a href="#s1-1c">The volatility trap</a></li>
-      <li class="sub"><a href="#s1-1d">What is risk, really?</a></li>
       <li><a href="#s1-2">1.2 Risk management framework</a></li>
       <li class="sub"><a href="#s1-2a">The six-step framework</a></li>
       <li class="sub"><a href="#s1-2b">Equity portfolio risk workflow</a></li>
@@ -96,98 +94,9 @@
   </header>
 
   <!-- ============ 1.1 ============ -->
-  <h2 class="sec" id="s1-1"><span class="num">1.1</span>Why Quantitative Risk &amp; Portfolio Management?</h2>
-  <p>IAPM taught you how to <em>build</em> a portfolio. QRPM asks what can go wrong once you own it.</p>
-  <figure class="dia">
-    <figcaption>The four pillars of QRPM</figcaption>
-<div class="dg">
-  <div class="dg-flow">
-    <div class="dg-box"><b>01 Foundation</b><span>Risk fundamentals: from a basic idea of risk to structured measurement frameworks</span></div>
-    <div class="dg-arrow">→</div>
-    <div class="dg-box"><b>02 Modelling</b><span>Quant models and portfolio optimisation</span></div>
-    <div class="dg-arrow">→</div>
-    <div class="dg-box"><b>03 Resilience</b><span>Performance evaluation, stress testing and governance</span></div>
-    <div class="dg-arrow">→</div>
-    <div class="dg-box accent"><b>04 Practice</b><span>Behavioural aspects and a real-data market simulation</span></div>
-  </div>
-</div>
-  </figure>
+  <h2 class="sec" id="s1-1"><span class="num">1.1</span>What is Risk?</h2>
 
-  <h3 id="s1-1a">The ₹10 crore question</h3>
-  <p><strong>You have ₹10 crore to invest. How much can you afford to lose tomorrow?</strong></p>
-  <div class="tbl-scroll">
-    <table>
-      <thead><tr><th>Allocation</th><th>Risk and volatility</th><th>Quantification</th></tr></thead>
-      <tbody>
-        <tr><td>What would you invest in?</td><td>What does risk mean?</td><td>How would a bank or mutual fund quantify its potential loss?</td></tr>
-        <tr><td>How would you decide the allocation?</td><td>Is a portfolio with 10% volatility necessarily riskier than one with 8%?</td><td>Can a software model tell us how much we might lose?</td></tr>
-        <tr><td>Can diversification completely eliminate risk?</td><td>What happens if the market falls 20% tomorrow?</td><td></td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p>As CIO of a ₹10 crore fund, the board asks you three questions:</p>
-  <figure class="dia">
-    <figcaption>The board's three questions</figcaption>
-<div class="dg">
-  <div class="dg-cols c3">
-    <div class="dg-box"><b>"What is the maximum we could lose?"</b><span>Maximum downside: Value at Risk (VaR)</span></div>
-    <div class="dg-box"><b>"How confident are you about that number?"</b><span>Estimation certainty: confidence intervals around the estimate</span></div>
-    <div class="dg-box accent"><b>"What happens in an extreme market event?"</b><span>Tail risk and shocks: stress testing and scenarios</span></div>
-  </div>
-</div>
-  </figure>
-  <p>The models do not remove risk. They help you <strong>understand, measure, compare and manage</strong> it.</p>
-
-  <h3 id="s1-1b">IAPM vs QRPM</h3>
-  <div class="tbl-scroll">
-    <table>
-      <thead><tr><th>IAPM (Investment Analysis &amp; Portfolio Management)</th><th>QRPM (Quantitative Risk &amp; Portfolio Management)</th></tr></thead>
-      <tbody>
-        <tr><td>What should I invest in?</td><td>What can go wrong?</td></tr>
-        <tr><td>Focus on return</td><td>Focus on risk</td></tr>
-        <tr><td>Security analysis</td><td>Risk measurement</td></tr>
-        <tr><td>Portfolio construction</td><td>Portfolio optimisation</td></tr>
-        <tr><td>Diversification</td><td>Risk aggregation</td></tr>
-        <tr><td>Performance</td><td>Risk-adjusted performance</td></tr>
-        <tr><td>Investment decision</td><td>Risk decision</td></tr>
-        <tr><td>Historical analysis</td><td>Modelling and simulation</td></tr>
-        <tr><td>Portfolio returns</td><td>Portfolio loss distribution</td></tr>
-        <tr><td>Normal market conditions</td><td>Stress and extreme conditions</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <h3 id="s1-1c">The volatility trap</h3>
-  <p><strong>"Does 2% daily volatility on ₹10,00,000 mean I will lose ₹20,000 tomorrow?"</strong> No. Volatility measures spread, so ₹20,000 is a typical one-standard-deviation move, up or down, not a fixed loss.</p>
-  <figure class="dia">
-    <figcaption>What 2% daily volatility on ₹10 lakh actually says (normal returns, mean taken as zero)</figcaption>
-<div class="dg">
-<svg class="dg-svg" viewBox="0 0 640 300" role="img" aria-label="Bell curve of tomorrow's profit or loss centred at zero; the left tail beyond minus 20,000 rupees is shaded and holds about 15.87 percent of outcomes">
-  <path class="fill" d="M60.0 249.5 L65.0 249.4 L70.0 249.3 L75.0 249.1 L80.0 248.9 L85.0 248.7 L90.0 248.4 L95.0 248.1 L100.0 247.7 L105.0 247.2 L110.0 246.6 L115.0 246.0 L120.0 245.2 L125.0 244.3 L130.0 243.3 L135.0 242.1 L140.0 240.8 L145.0 239.2 L150.0 237.5 L155.0 235.5 L160.0 233.3 L165.0 230.8 L170.0 228.0 L175.0 225.0 L180.0 221.6 L185.0 217.9 L190.0 213.8 L195.0 209.4 L200.0 204.6 L205.0 199.4 L210.0 193.9 L215.0 188.0 L220.0 181.8 L225.0 175.3 L230.0 168.4 L235.0 161.3 L240.0 153.9 L245.0 146.2 L250.0 138.5 L255.0 130.6 L260.0 122.6 L260.0 250 L60 250 Z"/>
-  <path class="ln" d="M60.0 249.5 L74.0 249.2 L88.0 248.5 L102.0 247.5 L116.0 245.8 L130.0 243.3 L144.0 239.6 L158.0 234.2 L172.0 226.8 L186.0 217.1 L200.0 204.6 L214.0 189.2 L228.0 171.2 L242.0 150.8 L256.0 129.0 L270.0 106.8 L284.0 85.6 L298.0 67.0 L312.0 52.5 L326.0 43.2 L340.0 40.0 L354.0 43.2 L368.0 52.5 L382.0 67.0 L396.0 85.6 L410.0 106.8 L424.0 129.0 L438.0 150.8 L452.0 171.2 L466.0 189.2 L480.0 204.6 L494.0 217.1 L508.0 226.8 L522.0 234.2 L536.0 239.6 L550.0 243.3 L564.0 245.8 L578.0 247.5 L592.0 248.5 L606.0 249.2 L620.0 249.5"/>
-  <line class="ax" x1="50" y1="250" x2="630" y2="250"/>
-  <line class="ln2" x1="260" y1="250" x2="260" y2="60"/><line class="ln2" x1="420" y1="250" x2="420" y2="60"/>
-  <line class="grid" x1="340" y1="250" x2="340" y2="40"/>
-  <text x="180" y="270" text-anchor="middle">−₹40,000</text><text x="260" y="270" text-anchor="middle">−₹20,000</text><text x="340" y="270" text-anchor="middle">0</text><text x="420" y="270" text-anchor="middle">+₹20,000</text><text x="500" y="270" text-anchor="middle">+₹40,000</text>
-  <text class="t" x="340" y="292" text-anchor="middle">Tomorrow's profit or loss</text>
-  <text class="a" x="150" y="150" text-anchor="middle">15.87% of days:</text>
-  <text class="a" x="150" y="168" text-anchor="middle">loss worse than ₹20,000</text>
-  <text class="t" x="340" y="30" text-anchor="middle">68.27% of days between −₹20,000 and +₹20,000</text>
-</svg>
-</div>
-  </figure>
-  <div class="box eg">
-    <span class="box-label">Worked example · Reading 2% volatility on ₹10 lakh</span>
-    <p>One standard deviation in rupees = 0.02 × ₹10,00,000 = <strong>₹20,000</strong>. If daily returns are roughly normal with a mean near zero:</p>
-    <ul>
-      <li>About <strong>68.27%</strong> of days end between a ₹20,000 loss and a ₹20,000 gain.</li>
-      <li>About <strong>15.87%</strong> of days (roughly 1 day in 6) end with a loss <em>bigger</em> than ₹20,000.</li>
-      <li>About <strong>2.28%</strong> of days end with a loss bigger than ₹40,000 (two standard deviations).</li>
-    </ul>
-    <p><strong>What it means:</strong> you may gain, lose a little, or lose much more than ₹20,000 (VaR, <a href="unit2a.html#s2-1">2.1</a>).</p>
-  </div>
-
-  <h3 id="s1-1d">What is risk, really?</h3>
+  <h3 id="s1-1d">Defining financial risk</h3>
   <p><strong>Who is more successful?</strong> Investor A earned 18% with enormous risk; B earned 14% with far lower risk. Returns cannot be judged alone, so B is better on a risk-adjusted basis (<a href="#s1-7">1.7</a>).</p>
   <p><strong>You invest ₹10 lakh today.</strong> After one year it could be worth:</p>
   <div class="tbl-scroll">
@@ -227,6 +136,36 @@
       <li><strong>Exposure:</strong> the USD 1 million liability.</li>
       <li><strong>Consequence:</strong> a stronger dollar raises the rupee bill.</li>
     </ul>
+  </div>
+
+  <h3 id="s1-1c">The volatility trap</h3>
+  <p><strong>"Does 2% daily volatility on ₹10,00,000 mean I will lose ₹20,000 tomorrow?"</strong> No. Volatility measures spread, so ₹20,000 is a typical one-standard-deviation move, up or down, not a fixed loss.</p>
+  <figure class="dia">
+    <figcaption>What 2% daily volatility on ₹10 lakh actually says (normal returns, mean taken as zero)</figcaption>
+<div class="dg">
+<svg class="dg-svg" viewBox="0 0 640 300" role="img" aria-label="Bell curve of tomorrow's profit or loss centred at zero; the left tail beyond minus 20,000 rupees is shaded and holds about 15.87 percent of outcomes">
+  <path class="fill" d="M60.0 249.5 L65.0 249.4 L70.0 249.3 L75.0 249.1 L80.0 248.9 L85.0 248.7 L90.0 248.4 L95.0 248.1 L100.0 247.7 L105.0 247.2 L110.0 246.6 L115.0 246.0 L120.0 245.2 L125.0 244.3 L130.0 243.3 L135.0 242.1 L140.0 240.8 L145.0 239.2 L150.0 237.5 L155.0 235.5 L160.0 233.3 L165.0 230.8 L170.0 228.0 L175.0 225.0 L180.0 221.6 L185.0 217.9 L190.0 213.8 L195.0 209.4 L200.0 204.6 L205.0 199.4 L210.0 193.9 L215.0 188.0 L220.0 181.8 L225.0 175.3 L230.0 168.4 L235.0 161.3 L240.0 153.9 L245.0 146.2 L250.0 138.5 L255.0 130.6 L260.0 122.6 L260.0 250 L60 250 Z"/>
+  <path class="ln" d="M60.0 249.5 L74.0 249.2 L88.0 248.5 L102.0 247.5 L116.0 245.8 L130.0 243.3 L144.0 239.6 L158.0 234.2 L172.0 226.8 L186.0 217.1 L200.0 204.6 L214.0 189.2 L228.0 171.2 L242.0 150.8 L256.0 129.0 L270.0 106.8 L284.0 85.6 L298.0 67.0 L312.0 52.5 L326.0 43.2 L340.0 40.0 L354.0 43.2 L368.0 52.5 L382.0 67.0 L396.0 85.6 L410.0 106.8 L424.0 129.0 L438.0 150.8 L452.0 171.2 L466.0 189.2 L480.0 204.6 L494.0 217.1 L508.0 226.8 L522.0 234.2 L536.0 239.6 L550.0 243.3 L564.0 245.8 L578.0 247.5 L592.0 248.5 L606.0 249.2 L620.0 249.5"/>
+  <line class="ax" x1="50" y1="250" x2="630" y2="250"/>
+  <line class="ln2" x1="260" y1="250" x2="260" y2="60"/><line class="ln2" x1="420" y1="250" x2="420" y2="60"/>
+  <line class="grid" x1="340" y1="250" x2="340" y2="40"/>
+  <text x="180" y="270" text-anchor="middle">−₹40,000</text><text x="260" y="270" text-anchor="middle">−₹20,000</text><text x="340" y="270" text-anchor="middle">0</text><text x="420" y="270" text-anchor="middle">+₹20,000</text><text x="500" y="270" text-anchor="middle">+₹40,000</text>
+  <text class="t" x="340" y="292" text-anchor="middle">Tomorrow's profit or loss</text>
+  <text class="a" x="150" y="150" text-anchor="middle">15.87% of days:</text>
+  <text class="a" x="150" y="168" text-anchor="middle">loss worse than ₹20,000</text>
+  <text class="t" x="340" y="30" text-anchor="middle">68.27% of days between −₹20,000 and +₹20,000</text>
+</svg>
+</div>
+  </figure>
+  <div class="box eg">
+    <span class="box-label">Worked example · Reading 2% volatility on ₹10 lakh</span>
+    <p>One standard deviation in rupees = 0.02 × ₹10,00,000 = <strong>₹20,000</strong>. If daily returns are roughly normal with a mean near zero:</p>
+    <ul>
+      <li>About <strong>68.27%</strong> of days end between a ₹20,000 loss and a ₹20,000 gain.</li>
+      <li>About <strong>15.87%</strong> of days (roughly 1 day in 6) end with a loss <em>bigger</em> than ₹20,000.</li>
+      <li>About <strong>2.28%</strong> of days end with a loss bigger than ₹40,000 (two standard deviations).</li>
+    </ul>
+    <p><strong>What it means:</strong> you may gain, lose a little, or lose much more than ₹20,000 (VaR, <a href="unit2a.html#s2-1">2.1</a>).</p>
   </div>
 
   <!-- ============ 1.2 ============ -->
