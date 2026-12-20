@@ -40,7 +40,6 @@
   <div class="side-group">
     <h4>Important</h4>
     <a class="side-unit" href="important.html"><span class="su-n">★</span><span>Classroom assignments</span></a>
-    <a class="side-unit" href="practice.html"><span class="su-n">PQ</span><span>Practice questions</span></a>
   </div>
 
   <div class="side-group">
@@ -80,13 +79,19 @@
       <li><a href="#q14">Q14 · Two-asset portfolio standard deviation</a></li>
     </ul>
   </div>
+  <div class="side-group">
+    <h4>Section E · Sir's questions</h4>
+    <ul class="side-toc">
+      <li><a href="#ca12">Short question · Why mean-variance optimisation is sensitive to estimated returns, and how Bayes helps</a></li>
+    </ul>
+  </div>
 </aside>
 
 <main>
 <div class="wrap">
 
   <header class="masthead">
-    <div class="mh-eyebrow">Question bank · Unit 3 · 14 questions</div>
+    <div class="mh-eyebrow">Question bank · Unit 3 · 15 questions</div>
     <h1>Unit 3 Questions: Portfolio Construction and Optimization</h1>
     <p class="mh-sub">Case-style questions in the end-semester pattern, with full working, model answers and marking schemes. Every answer uses what is on the Unit 3 page. Try each question first, then press Show answer.</p>
     <div class="mh-meta">
@@ -341,7 +346,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
   <div class="answer">
     <ul>
       <li><strong>(a)</strong> Noisy 10-year averages were treated as certain, so MVO chased the best-looking stocks and shorted the worst.</li>
-      <li><strong>(a)</strong> That is the extreme reliance on historical returns Black–Litterman avoids (<a href="unit3.html#s3-7b">3.7</a>; full answer: <a href="important.html#i12">Classroom Q12</a>).</li>
+      <li><strong>(a)</strong> That is the extreme reliance on historical returns Black–Litterman avoids (<a href="unit3.html#s3-7b">3.7</a>; full answer: <a href="#ca12">Classroom Q12</a>).</li>
       <li><strong>(b) Steps:</strong> equilibrium returns from index weights, add the L&amp;T view with its confidence, feed revised returns into MVO.</li>
     </ul>
     <div class="tbl-scroll"><table>
@@ -421,6 +426,31 @@ c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
 M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.0839em;"><span></span></span></span></span></span></span></span><span style="top:-0.5928em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0.1039</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">10.39%</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:2.7672em;"><span></span></span></span></span></span></span></span></span></span></span></span><!--/m--></div>
     <p><strong>Answer: portfolio standard deviation ≈ 10.39%.</strong></p>
     <div class="box exam"><span class="box-label">Marking scheme</span><p>Formula: 1.5 marks. Substitution with decimals: 1.5 marks. Three terms and their sum: 1 mark. Square root and answer: 1 mark.</p></div>
+  </div>
+
+  <!-- ================= SECTION E ================= -->
+  <h2 class="sec qb-divider" id="qe">Section E · Sir's classroom questions</h2>
+  <p>Questions sir set on Google Classroom (assignments and the practice sheet) that belong to this unit, with full answers.</p>
+
+  <h3 id="ca12">Short question · Why mean-variance optimisation is sensitive to estimated returns, and how Bayes helps</h3>
+  <p class="q-meta">Unit 3 · <a href="unit3.html#s3-7">3.7 Black–Litterman</a>, <a href="unit3.html#s3-8">3.8 Bayesian approaches</a></p>
+  <div class="q-text"><p>Why is classical mean-variance optimisation sensitive to estimated returns, and how does a Bayesian approach help?</p></div>
+  <div class="answer">
+    <p><strong>Why it is sensitive:</strong></p>
+    <ul>
+      <li><strong>Inputs treated as exact:</strong> the optimiser takes each expected return as a known fact, though it is only a noisy estimate. Five years of data on a stock with 25% to 30% volatility gives a mean that could be off by several percentage points.</li>
+      <li><strong>Error maximiser:</strong> it piles into assets whose returns were overestimated by luck and shorts or drops the ones underestimated. The "optimal" portfolio is optimal for the errors.</li>
+      <li><strong>Means matter most:</strong> weights react far more to errors in expected returns than to errors in variances or covariances (Research has estimated roughly ten times more than variances).</li>
+      <li><strong>Result:</strong> extreme, concentrated, unstable weights that flip when an estimate changes slightly, and poor performance out of sample.</li>
+    </ul>
+    <p><strong>How a Bayesian approach helps:</strong></p>
+    <ul>
+      <li><strong>Starts from a prior</strong> (for example market-equilibrium returns) and updates it with the data. The posterior is a precision-weighted average, so noisy sample means move the estimate only part of the way towards the new view, depending on how much you trust each (see <a href="unit3.html#s3-8b">3.8</a>).</li>
+      <li><strong>Shrinkage:</strong> pulls extreme estimates towards a common value, which tames the error maximiser.</li>
+      <li><strong>Uses parameter uncertainty</strong> explicitly, so less certain assets get less weight.</li>
+      <li><strong>Black–Litterman</strong> is the best-known example: equilibrium returns blended with investor views by confidence, giving diversified, intuitive weights (<a href="unit3.html#s3-7d">3.7</a>).</li>
+    </ul>
+    <div class="box exam"><span class="box-label">Marking scheme</span><p>Sensitivity explained (exact inputs, error maximiser, unstable weights): 2.5 marks. Bayesian prior-posterior, shrinkage and Black–Litterman: 2.5 marks.</p></div>
   </div>
 
   <div class="pager">
