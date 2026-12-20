@@ -89,6 +89,8 @@
       <li><a href="#ca11">Classroom post · AMC equity portfolio of ₹25 lakh: parametric and historical VaR</a></li>
       <li><a href="#ca16">Upload task · ABC Wealth Management under three economic scenarios</a></li>
       <li><a href="#ps8">Practice sheet Q8 · One-day parametric VaR on ₹50 lakh</a></li>
+      <li><a href="#cb2">Assignment 2 Q2 · ₹50 lakh 99% VaR breached</a></li>
+      <li><a href="#cb7">Assignment 2 Q7 · Mutual fund: rates, equity, credit and REIT shocks</a></li>
     </ul>
   </div>
 </aside>
@@ -97,7 +99,7 @@
 <div class="wrap">
 
   <header class="masthead">
-    <div class="mh-eyebrow">Question bank · Unit 2A · 21 questions</div>
+    <div class="mh-eyebrow">Question bank · Unit 2A · 23 questions</div>
     <h1>Unit 2A Questions: VaR, Expected Shortfall and Stress Testing</h1>
     <p class="mh-sub">Case-style questions in the end-semester pattern, with full working and marking schemes. Numericals on parametric, historical and Monte Carlo VaR and ES, scenario and stress tests, plus judgement questions. Try each one first, then press Show answer.</p>
     <div class="mh-meta">
@@ -624,6 +626,70 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
       <li>Higher confidence gives a larger VaR because it covers more of the bad tail. VaR does not say how big the loss is on the days it is breached; that needs Expected Shortfall (<a href="unit2a.html#s2-2">2.2</a>).</li>
     </ul>
     <div class="box exam"><span class="box-label">Marking scheme</span><p>Definition and formula: 2 marks. VaR at 95%: 2.5 marks. VaR at 99%: 2.5 marks. Interpretation of both, with the confidence-level effect: 3 marks.</p></div>
+  </div>
+
+  <h3 id="cb2">Assignment 2 Q2 · ₹50 lakh 99% VaR breached</h3>
+  <p class="q-meta">Unit 2A · <a href="unit2a.html#s2-1">2.1 VaR</a>, <a href="unit2a.html#s2-3">2.3 three methods</a>, <a href="unit2a.html#s2-2b">2.2 VaR vs ES</a></p>
+  <div class="q-text"><p>A portfolio manager estimates the daily Value at Risk (VaR) of an equity portfolio at ₹50 lakh at a 99% confidence level using the parametric method. However, during a period of extreme market volatility, the portfolio incurs losses significantly exceeding the estimated VaR.</p>
+    <p>(a) Explain the concept of Value at Risk and interpret the given VaR estimate. (3 marks)<br>(b) Compare parametric VaR, historical simulation VaR and Monte Carlo VaR. Discuss their respective strengths and limitations. (4 marks)<br>(c) Explain how Expected Shortfall (Conditional VaR) addresses some of the limitations of VaR. (3 marks)</p></div>
+  <div class="answer">
+    <p><strong>(a) VaR</strong> is the loss that will not be exceeded over a given time horizon at a given confidence level, in normal market conditions. It has three parts: amount, horizon, confidence.</p>
+    <ul>
+      <li><strong>Interpretation:</strong> on 99% of trading days the loss should not exceed ₹50 lakh. On about 1 day in 100 (2 to 3 days a year) it is expected to be larger.</li>
+      <li>VaR is a threshold, not a maximum. It says nothing about how big the loss is on those bad days, which is why a crisis loss far above ₹50 lakh does not by itself mean the model was wrong; repeated breaches would (backtesting, <a href="unit4.html#s4-3b">4.3</a>).</li>
+      <li>Parametric VaR assumes normal returns. Real returns have fat tails, so in extreme volatility the true 1% loss is bigger than the normal curve predicts.</li>
+    </ul>
+    <p><strong>(b) The three methods.</strong></p>
+    <div class="tbl-scroll"><table>
+      <thead><tr><th>Method</th><th>How</th><th>Strengths</th><th>Limitations</th></tr></thead>
+      <tbody>
+        <tr><td>Parametric</td><td>V × (Zσ − μ) from mean and SD</td><td>Fast, simple, easy to scale and explain</td><td>Assumes normality; understates fat tails; weak for options</td></tr>
+        <tr><td>Historical simulation</td><td>Re-run past daily returns, read the cutoff loss</td><td>No distribution assumed; real fat tails and correlations</td><td>Only as good as the window; misses events not in the data; slow to react</td></tr>
+        <tr><td>Monte Carlo</td><td>Simulate thousands of paths from a model, read the cutoff</td><td>Flexible: non-normal returns, options, many factors</td><td>Heavy computing; model risk (wrong assumptions in, wrong VaR out)</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>(c) Expected Shortfall</strong> = the average loss on the days when the loss exceeds VaR.</p>
+    <ul>
+      <li>It answers "if we do breach, how bad on average?", the question VaR ignores. Two portfolios with the same ₹50 lakh VaR can have very different ES.</li>
+      <li>It captures tail size, so fat tails and crash risk show up in the number.</li>
+      <li>It is subadditive: the ES of a combined portfolio is never more than the sum of the parts, so it always rewards diversification (VaR can fail this).</li>
+      <li>Basel's market-risk rules now use 97.5% ES in place of 99% VaR for this reason.</li>
+    </ul>
+    <div class="box exam"><span class="box-label">Marking scheme</span><p>(a) Definition 1, interpretation 1, why breaches happen 1. (b) Each method with one strength and one limitation, about 1.3 each. (c) Definition 1, tail and severity point 1, subadditivity or Basel 1.</p></div>
+  </div>
+
+  <h3 id="cb7">Assignment 2 Q7 · Mutual fund: rates, equity, credit and REIT shocks</h3>
+  <p class="q-meta">Unit 2A · <a href="unit2a.html#s2-5">2.5 stress testing and scenario analysis</a>, <a href="unit2a.html#s2-5e">reverse stress testing</a></p>
+  <div class="q-text"><p>A mutual fund has significant exposure to banking stocks, corporate bonds and real estate investment trusts (REITs). The fund's risk management team has identified the following potential developments: a sudden increase of 200 basis points in interest rates; a 20% decline in equity markets; a significant deterioration in corporate credit quality; a sharp decline in real estate valuations.</p>
+    <p>(a) Explain how each of these developments could affect the fund's portfolio value. (4 marks)<br>(b) Differentiate between sensitivity analysis, scenario analysis and stress testing. (3 marks)<br>(c) Explain how reverse stress testing can help the fund identify vulnerabilities that may threaten its financial stability. (3 marks)</p></div>
+  <div class="answer">
+    <p><strong>(a) Effect of each development</strong></p>
+    <div class="tbl-scroll"><table>
+      <thead><tr><th>Development</th><th>Effect on the fund</th></tr></thead>
+      <tbody>
+        <tr><td>+200 bp rates</td><td>Corporate bond prices fall (longer bonds fall more); REIT values fall as yields and financing costs rise; banks lose on their own bond holdings and see more loan stress</td></tr>
+        <tr><td>Equity −20%</td><td>Bank stocks fall about β × 20% (often more, banks are high beta); REIT units fall with the market</td></tr>
+        <tr><td>Credit deterioration</td><td>Spreads widen and ratings are cut, so bond prices drop; defaults cause direct losses; banks' bad loans and provisions rise, hitting their shares</td></tr>
+        <tr><td>Real estate fall</td><td>REIT NAVs fall; banks with property loans face higher defaults; developer bonds weaken</td></tr>
+      </tbody>
+    </table></div>
+    <p>The four are linked: one recession can trigger all of them together, so losses add up rather than offset.</p>
+    <p><strong>(b) Three techniques</strong></p>
+    <div class="tbl-scroll"><table>
+      <thead><tr><th>Basis</th><th>Sensitivity analysis</th><th>Scenario analysis</th><th>Stress testing</th></tr></thead>
+      <tbody>
+        <tr><td>What changes</td><td>One factor, others held fixed</td><td>Several factors together, in a consistent story</td><td>Extreme but plausible shocks</td></tr>
+        <tr><td>Example</td><td>Rates +100 bp only</td><td>Recession: rates up, equity −20%, spreads wider</td><td>2008-style crash on today's portfolio</td></tr>
+        <tr><td>Answers</td><td>How sensitive is value to this factor?</td><td>What if this future happens?</td><td>Can we survive the worst?</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>(c) Reverse stress testing</strong> starts from the failure point and works backwards: define an outcome the fund cannot survive (for example NAV −30%, or redemptions it cannot meet), then find which combinations of shocks would cause it.</p>
+    <ul>
+      <li>It finds hidden weak spots that normal scenarios miss, such as the same banks appearing in both equity and bond holdings, or REITs and banks failing together.</li>
+      <li>It shows how close the fund is to failure, and which single exposures matter most.</li>
+      <li>It leads to action: concentration limits, liquidity buffers, hedges and early-warning triggers.</li>
+    </ul>
+    <div class="box exam"><span class="box-label">Marking scheme</span><p>(a) 1 per development. (b) 1 per technique. (c) Definition 1, vulnerabilities found 1, actions 1.</p></div>
   </div>
 
   <div class="pager">
