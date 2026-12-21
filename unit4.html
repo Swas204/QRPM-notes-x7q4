@@ -63,7 +63,7 @@
       <li class="sub"><a href="#s4-3b">Backtesting VaR: exceptions</a></li>
       <li class="sub"><a href="#s4-3c">Basel traffic light</a></li>
       <li><a href="#s4-4">4.4 Stress testing under extreme events</a></li>
-      <li class="sub"><a href="#s4-4a">Why VaR is not enough, six types</a></li>
+      <li class="sub"><a href="#s4-4a">Why VaR is not enough, two more types</a></li>
       <li class="sub"><a href="#s4-4c">Worked: replaying 2020</a></li>
       <li><a href="#s4-5">4.5 Enterprise risk management</a></li>
       <li class="sub"><a href="#s4-5a">The EV launch scenario</a></li>
@@ -74,14 +74,13 @@
       <li class="sub"><a href="#s4-5f">ISO 31000:2018</a></li>
       <li class="sub"><a href="#s4-5g">COSO vs ISO 31000</a></li>
       <li class="sub"><a href="#s4-5h">Other frameworks</a></li>
+      <li><a href="#s4-6">4.6 Quantitative governance and model risk (brief)</a></li>
       <li><a href="#s4-7">4.7 Case: LTCM, 1998</a></li>
       <li><a href="#s4-8">4.8 Case: Global Financial Crisis, 2007â€“09</a></li>
       <li><a href="#s4-9">4.9 Reforms after the crises</a></li>
       <li class="sub"><a href="#s4-9a">After LTCM</a></li>
       <li class="sub"><a href="#s4-9b">After 2008: Basel III</a></li>
       <li class="sub"><a href="#s4-9c">Dodd-Frank and OTC derivatives</a></li>
-      <li><a href="#s4-np">Not covered in the PPTs</a></li>
-      <li class="sub"><a href="#s4-6">4.6 Quantitative governance and model risk</a></li>
       <li class="fs-toc"><a href="#s4-fs">Formula sheet</a></li>
     </ul>
   </div>
@@ -91,7 +90,7 @@
 <div class="wrap">
 
   <header class="masthead">
-    <div class="mh-eyebrow">Unit 4 Â· 8 sections</div>
+    <div class="mh-eyebrow">Unit 4 Â· 9 sections (1 brief)</div>
     <h1>Performance Evaluation and Risk Governance</h1>
     <p class="mh-sub">Did the manager add value for the risk taken, does the risk model work, and who oversees risk across the firm? Then two cases where it went wrong: LTCM (1998) and the 2007 to 2009 crisis.</p>
     <!-- FS JUMP --><p class="fs-jump"><a href="#s4-fs">Formulas first: jump to this unit's formula sheet â†“</a></p>
@@ -425,16 +424,19 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">â€
   <h2 class="sec" id="s4-4"><span class="num">4.4</span>Stress Testing under Extreme Market Events</h2>
   <p>Stress testing (extreme but plausible conditions) is defined in <a href="unit2a.html#s2-5b">2.5</a>.</p>
 
-  <h3 id="s4-4a">Why VaR is not enough, and the six types</h3>
-  <p>The four reasons VaR misses extreme events and the worked stress tests are in <a href="unit2a.html#s2-5a">2.5</a>. The six types:</p>
+  <h3 id="s4-4a">Why VaR is not enough, and two more types</h3>
+  <p>VaR describes losses in normal markets at a given confidence level, while stress testing asks "what if something far worse happens?" Why it is needed:</p>
+  <ul>
+    <li>Historical data may contain no crisis, or only a mild one.</li>
+    <li>Models often assume normal returns, understating extreme losses.</li>
+    <li>In a crash, correlations rise, so diversification benefits shrink.</li>
+    <li>VaR does not say how large losses can be beyond the threshold.</li>
+  </ul>
+  <p>Historical (e.g. 2008, COVID March 2020, June 2024 election-day fall), hypothetical, sensitivity and reverse stress tests, with worked examples: see <a href="unit2a.html#s2-5c">2.5</a>.</p>
   <div class="dg">
-  <div class="dg-cols c3">
-    <div class="dg-box"><b>Historical</b><span>Replay a past crisis on today's portfolio. Ex: 2008 crisis, COVID crash of March 2020, June 2024 election-day fall.</span></div>
-    <div class="dg-box"><b>Hypothetical</b><span>Design a plausible new shock. Ex: oil price spike, sharp rupee fall, interest-rate shock.</span></div>
-    <div class="dg-box"><b>Sensitivity</b><span>Change one risk factor at a time. Ex: market falls 10%, 20%, 30%.</span></div>
-    <div class="dg-box"><b>Correlation stress</b><span>Set correlations close to 1. Ex: a sell-off in which all stocks fall together (<a href="unit2a.html#s2-4c">brief on correlations</a>).</span></div>
+  <div class="dg-cols c2">
+    <div class="dg-box"><b>Correlation stress</b><span>Set correlations close to 1. Ex: a sell-off in which all stocks fall together (<a href="unit2a.html#s2-4c">2.4</a>).</span></div>
     <div class="dg-box"><b>Liquidity stress</b><span>Assume wider spreads and forced selling at poor prices. Ex: a falling market with few buyers.</span></div>
-    <div class="dg-box accent"><b>Reverse stress test</b><span>Start from a loss that would be unacceptable and work back to what could cause it.</span></div>
   </div>
   </div>
 
@@ -559,7 +561,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">â€
   <div class="tbl-scroll"><table>
     <thead><tr><th>Framework</th><th>Area of application</th><th>Main purpose</th></tr></thead>
     <tbody>
-      <tr><td>Basel III</td><td>Banking</td><td>Capital, liquidity and prudential risk requirements (<a href="#s4-9b">4.9</a>)</td></tr>
+      <tr><td>Basel III</td><td>Banking</td><td>Capital, liquidity and prudential risk requirements (<a href="unit5.html#s5-3b">5.3</a>)</td></tr>
       <tr><td>NIST RMF</td><td>IT and cybersecurity</td><td>Managing information-system security risks</td></tr>
       <tr><td>COBIT</td><td>IT governance</td><td>Governance and management of enterprise IT</td></tr>
       <tr><td>Solvency II</td><td>Insurance in the EU</td><td>Risk-based capital and supervisory requirements</td></tr>
@@ -567,6 +569,16 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">â€
       <tr><td>IFRS S1 and S2</td><td>Sustainability-related financial disclosures</td><td>Disclosure of sustainability-related risks and opportunities</td></tr>
     </tbody>
   </table></div>
+
+  <!-- ============ 4.6 (brief) ============ -->
+  <h2 class="sec" id="s4-6"><span class="num">4.6</span>Quantitative Governance and Model Risk Control</h2>
+  <p id="s4-np"><span class="chip plain">Brief Â· not in the PPTs</span></p>
+  <ul>
+    <li><strong>Model risk:</strong> loss or bad decisions because a model is wrong or used for the wrong job. LTCM (<a href="#s4-7">4.7</a>) is the classic case.</li>
+    <li id="s4-6b"><strong>Three lines</strong> (<a href="#s4-5h">4.5</a>): model owners build and use models, an independent validation team challenges them, and internal audit checks both.</li>
+    <li id="s4-6c"><strong>In practice:</strong> a model inventory, models ranked by importance, and independent validation (including backtesting as in <a href="#s4-3">4.3</a>) before and during use.</li>
+    <li id="s4-6d"><strong>Guidance:</strong> the US Fed's SR 11-7, built on "effective challenge"; the RBI expects board-approved model policies, independent validation and regular backtesting.</li>
+  </ul>
 
   <!-- ============ 4.7 ============ -->
   <h2 class="sec" id="s4-7"><span class="num">4.7</span>Case Study 1: Long-Term Capital Management (LTCM), 1998</h2>
@@ -659,19 +671,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">â€
   </div>
 
   <h3 id="s4-9b">After 2008: Basel III</h3>
-  <p>Basel III has five aims:</p>
-  <figure class="dia">
-    <figcaption>Basel III: five aims</figcaption>
-  <div class="dg">
-  <div class="dg-cols c5">
-    <div class="dg-box accent"><b>Strengthen bank capital requirements</b><span>a solid financial foundation; fewer bank failures</span></div>
-    <div class="dg-box"><b>Limit procyclicality</b><span>curb the tendency to take more risk when times are good</span></div>
-    <div class="dg-box"><b>Reduce bank leverage</b><span>limit reliance on debt and other liabilities relative to capital</span></div>
-    <div class="dg-box"><b>Liquidity requirements</b><span>enough liquid assets to meet short-term obligations</span></div>
-    <div class="dg-box"><b>Enhanced risk capture</b><span>disclose risk profile, capital position and risk practices</span></div>
-  </div>
-  </div>
-  </figure>
+  <p>After 2008 the main bank reform was Basel III: stronger capital, a leverage limit, buffers against procyclicality, liquidity rules and more disclosure (see <a href="unit5.html#s5-3b">5.3</a>).</p>
 
   <h3 id="s4-9c">Dodd-Frank and OTC derivatives reforms</h3>
   <p>Also: the US <strong>Dodd-Frank Act</strong>, <strong>stronger oversight of systemically important financial institutions</strong>, and <strong>OTC derivatives</strong> reforms:</p>
@@ -682,15 +682,6 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">â€
     <div class="dg-box soft"><b>03 Margin requirements</b><span>Margin for certain non-centrally cleared contracts</span></div>
   </div>
   </div>
-  <!-- ============ Not covered ============ -->
-  <h2 class="sec" id="s4-np">Not covered in the PPTs</h2>
-  <h3 id="s4-6">4.6 Quantitative governance and model risk control</h3>
-  <ul>
-    <li><strong>Model risk:</strong> loss or bad decisions because a model is wrong or used for the wrong job. LTCM (<a href="#s4-7">4.7</a>) is the classic case.</li>
-    <li id="s4-6b"><strong>Three lines</strong> (<a href="#s4-5h">4.5</a>): model owners build and use models, an independent validation team challenges them, and internal audit checks both.</li>
-    <li id="s4-6c"><strong>In practice:</strong> a model inventory, models ranked by importance, and independent validation (including backtesting as in <a href="#s4-3">4.3</a>) before and during use.</li>
-    <li id="s4-6d"><strong>Guidance:</strong> the US Fed's SR 11-7, built on "effective challenge"; the RBI expects board-approved model policies, independent validation and regular backtesting.</li>
-  </ul>
 
   <!-- FORMULA SHEET START -->
   <h2 class="sec" id="s4-fs">Formula sheet</h2>

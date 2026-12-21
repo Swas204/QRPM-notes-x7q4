@@ -65,8 +65,8 @@
       <li><a href="#s2-9">2.9 Structural and reduced-form models</a></li>
       <li class="sub"><a href="#s2-9a">Structural models and Merton</a></li>
       <li class="sub"><a href="#s2-9b">Reduced-form models</a></li>
-      <li class="sub"><a href="#s2-9d">Structural vs reduced-form</a></li>
       <li class="sub"><a href="#s2-9c">Hazard rate and survival</a></li>
+      <li class="sub"><a href="#s2-9d">Structural vs reduced-form</a></li>
       <li><a href="#s2-10">2.10 Altman Z-score</a></li>
       <li class="sub"><a href="#s2-10a">Original Z-score</a></li>
       <li class="sub"><a href="#s2-10b">Modified Z''-score</a></li>
@@ -394,18 +394,6 @@
     <li><strong>Market inputs:</strong> credit spreads, interest rates, rating migrations.</li>
   </ul>
 
-  <h3 id="s2-9d">Structural vs reduced-form</h3>
-  <div class="compare">
-    <div class="cmp">
-      <h5>Structural model asks</h5>
-      <ul><li>"Will the company's assets fall below its debt obligations?"</li><li>Looks inward at balance sheet solvency.</li></ul>
-    </div>
-    <div class="cmp alt">
-      <h5>Reduced-form model asks</h5>
-      <ul><li>"What is the probability that this borrower will default during the next 1, 2 or 5 years?"</li><li>Looks outward at market data to estimate default timing.</li></ul>
-    </div>
-  </div>
-
   <h3 id="s2-9c">Default intensity (hazard rate) and survival</h3>
   <div class="box def">
     <span class="box-label">Definition</span>
@@ -423,6 +411,18 @@
     <span class="box-label">Worked example · A 5-year loan at λ = 2%</span>
     <div class="m-d" data-tex="\begin{aligned} S(5) &amp;= e^{-0.02 \times 5} \\ &amp;= e^{-0.10} \\ &amp;= 0.9048 \\[4pt] PD(5) &amp;= 1 - 0.9048 \\ &amp;= 9.52\% \end{aligned}"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:7.6482em;vertical-align:-3.5741em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:4.0741em;"><span style="top:-6.21em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="mopen">(</span><span class="mord">5</span><span class="mclose">)</span></span></span><span style="top:-4.6859em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:-3.1859em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:-1.2859em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mopen">(</span><span class="mord">5</span><span class="mclose">)</span></span></span><span style="top:0.2141em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:3.5741em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:4.0741em;"><span style="top:-6.21em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">0.02</span><span class="mbin mtight">×</span><span class="mord mtight">5</span></span></span></span></span></span></span></span></span></span></span><span style="top:-4.6859em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">0.10</span></span></span></span></span></span></span></span></span></span></span><span style="top:-3.1859em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0.9048</span></span></span><span style="top:-1.2859em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">0.9048</span></span></span><span style="top:0.2141em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">9.52%</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:3.5741em;"><span></span></span></span></span></span></span></span></span></span></span></span><!--/m--></div>
     <p><strong>What it means:</strong> about 90.5% chance of surviving five years, 9.52% chance of default.</p>
+  </div>
+
+  <h3 id="s2-9d">Structural vs reduced-form</h3>
+  <div class="compare">
+    <div class="cmp">
+      <h5>Structural model asks</h5>
+      <ul><li>"Will the company's assets fall below its debt obligations?"</li><li>Looks inward at balance sheet solvency.</li></ul>
+    </div>
+    <div class="cmp alt">
+      <h5>Reduced-form model asks</h5>
+      <ul><li>"What is the probability that this borrower will default during the next 1, 2 or 5 years?"</li><li>Looks outward at market data to estimate default timing.</li></ul>
+    </div>
   </div>
 
   <!-- ============ 2.10 ============ -->
